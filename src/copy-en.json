@@ -1,0 +1,151 @@
+{
+  "lang": "en",
+  "title": "Origami Campus",
+  "skip": "Skip to content",
+  "navHome": "Home",
+  "navPlay": "Play",
+  "navOnline": "Play online",
+  "navDownload": "Download",
+  "navJoin": "Join",
+  "navContact": "Contact",
+  "langZh": "中文",
+  "langEn": "English",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeNight": "Night",
+  "themeLabel": "Appearance",
+  "heroKicker": "Open University Game",
+  "heroTitle": "Fold a university onto paper, then walk into the pop-up book.",
+  "heroBody": "Origami Campus wants every university in this book. Come back and help keep this shared home. Sponsorship, support, and collaboration are welcome. Your support means a great deal. Development is hard, and model tokens are expensive.",
+  "heroAction": "Download the game",
+  "heroOnline": "Play online",
+  "heroNote": "Different builds will be uploaded over time. Source and prompts are also being prepared.",
+  "homePlay": "See play and the three campuses",
+  "homeJoin": "Build a new school together",
+  "homeContact": "Feedback and contact",
+  "shotDayAlt": "A paper cat with a lantern stands before the paper wing gate on Xiasha campus",
+  "shotDayCaption": "Xiasha campus · Paper wing gate",
+  "shotNightAlt": "Xiasha paper wing gate at night, with the paper cat holding a lantern",
+  "spiritTitle": "Bring every university in",
+  "spiritLead": "We want every university folded into this pop-up book. Come back, and help keep a shared home for everyone who studied there.",
+  "spiritBody": "Zhejiang Gongshang University is the first model. After that, students, clubs, and developers can add each school's campuses, stories, and memories together.",
+  "sponsorTitle": "Sponsorship, support, and collaboration are welcome",
+  "sponsorLead": "Your sponsorship means a great deal to us. Development is hard, and model tokens are expensive. Support lets us keep adding more universities and keep the game alive.",
+  "sponsorBody": "Individuals, universities, and game studios are welcome to sponsor, support, or collaborate. An email is enough to start.",
+  "sponsorAction": "Email us to support the game",
+  "promoTitle": "This university can keep growing together",
+  "promoLead": "You can help build a new school, join maintenance, read the open source, and bring a good idea into the game.",
+  "promoItems": [
+    {
+      "name": "Build a new school together",
+      "body": "Zhejiang Gongshang University is the first model. Schools in China and overseas can fold their own campuses the same way."
+    },
+    {
+      "name": "Join the maintenance",
+      "body": "Students, clubs, and developers can claim a campus, edit places, signs, and seals, then promote a verified pack."
+    },
+    {
+      "name": "Open source",
+      "body": "We plan to open the full source so people can read it, learn from it, and help keep it alive."
+    },
+    {
+      "name": "Bring a good idea",
+      "body": "Ideas for play, campuses, events, and tools are welcome. We can turn them into game content together."
+    }
+  ],
+  "playTitle": "Play and campuses",
+  "onlineTitle": "Play online",
+  "onlineFrameTitle": "Origami Campus · Web demo",
+  "onlineLead": "The web build of Origami Campus is now playable online. Pick a paper cat or figure, enter a player ID, and step into the pop-up book of Zhejiang Gongshang University.",
+  "onlineNote": "The web build lets you explore Xiasha, Jiaogong Road, and Tonglu; the story starts at Xiasha. The first load is about 174 MiB and needs WebGL 2 and WebAssembly. A desktop browser is recommended; on touch screens, play in landscape. Use the installed build for local-network duo play. Progress stays in this browser.",
+  "onlineLoading": "Opening the web demo. The first load is about 174 MiB, so give it a moment.",
+  "onlineError": "The web demo did not load. Check the connection and try again, or open it in a new window.",
+  "onlineRetry": "Try again",
+  "onlineOpen": "Open the demo in a new window",
+  "documentHome": "Origami Campus · Official site",
+  "documentPlay": "Origami Campus · Play and campuses",
+  "documentOnline": "Origami Campus · Play online",
+  "documentDownload": "Origami Campus · Download",
+  "documentJoin": "Origami Campus · Join",
+  "documentContact": "Origami Campus · Feedback and contact",
+  "modesTitle": "Three ways across the same sheet",
+  "modesLead": "Once the campus is folded small, walking, bridge-folding, boating, and flying still happen on that sheet.",
+  "modes": [
+    {
+      "name": "Explore",
+      "body": "Pick a clear day, or let the hour and weather fall at random. Walk with a lantern, enter buildings, collect paper seals, and review the route in the journal."
+    },
+    {
+      "name": "Duo · local network",
+      "body": "One player holds a paper corner while the other joins the far edge. In the duo story, one carries fire and the other carries water."
+    },
+    {
+      "name": "Story",
+      "body": "Leave with a letter, fold the bridges, collect the seasonal seals, and read the reply at the end of the route."
+    }
+  ],
+  "travelTitle": "Paper travel",
+  "travelBody": "Walk with a lantern, ride a paper sword, glide under a paper canopy, fly on a paper crane, sit in a paper plane, or row a paper boat. A library card holds a paper cat or a paper figure, with a scarf, lantern, and letter bag.",
+  "shotTravelAlt": "Travel slips list walking, sword-riding, canopy glide, paper crane, paper plane, and paper boat",
+  "campusesTitle": "Three campuses",
+  "campusesLead": "Zhejiang Gongshang University is the first university model. Other schools can fold their own campuses into the same game.",
+  "campuses": [
+    {
+      "id": "xiasha",
+      "name": "Xiasha",
+      "body": "The main stage: the paper wing gate, glass pyramid, ink lake, flower clock, library, and the seasonal mail route. Explore, duo, and story are open."
+    },
+    {
+      "id": "jiaogong",
+      "name": "Jiaogong Road",
+      "body": "West library and museum, gardens, gymnasium, the bridge toward the middle campus, then the east campus. Exploration is open."
+    },
+    {
+      "id": "tonglu",
+      "name": "Tonglu, Hangzhou College of Commerce",
+      "body": "Library, youth square, Keming Lake, teaching clusters, sports halls, and academy housing. Exploration is open."
+    }
+  ],
+  "shotJournalAlt": "Xiasha journal map marking the paper wing gate and collected seals",
+  "shotJournalCaption": "Journal · Xiasha campus",
+  "downloadTitle": "Download a build",
+  "downloadLead": "Different versions will be uploaded here. When a build is ready, you can download it by platform and version.",
+  "downloadEmpty": "No downloadable build is listed yet.",
+  "downloadEmptyHint": "New packages will appear on this page after they are uploaded. You can read the play page first, or write to tell us which build you need.",
+  "downloadLoading": "Reading the version list.",
+  "downloadError": "The version list could not be read.",
+  "downloadRetry": "Try again",
+  "downloadAction": "Download",
+  "downloadVersion": "Version",
+  "downloadPlatform": "Platform",
+  "joinTitle": "Build a new school together",
+  "joinLead": "People in China and overseas are welcome. You can maintain your own university, read the source when it opens, and bring a good idea into the game.",
+  "joinItems": [
+    {
+      "name": "Build a new school",
+      "body": "Claim a university and gather places, signs, and seals by campus. Schools in China and overseas are both welcome."
+    },
+    {
+      "name": "Join maintenance",
+      "body": "Fix problems, fill in notes, and check campus content. The main branch keeps the playable stable build. Campus edits stay on their own branches."
+    },
+    {
+      "name": "Open source",
+      "body": "The full source is being prepared for release. After that, you can read the project, learn the method, and send improvements."
+    },
+    {
+      "name": "A good idea",
+      "body": "New play, events, and tools are welcome if they help more schools walk into this pop-up book."
+    }
+  ],
+  "joinAction": "Write to join",
+  "madeTitle": "How it was made",
+  "madeBody": "The idea comes from origami, and from GPT Astra 6.3. A playable origami university game was made in one day, from zero, with GPT Prox 20 and five agents working in parallel. The engine is Unity.",
+  "contactTitle": "Feedback and contact",
+  "contactLead": "Feedback is welcome. We also hope to work with game studios, welcome sponsorship, and accept custom campus sheets. Send an email directly.",
+  "contactBody": "The game is planned for storefronts in China and overseas. In-game ad slots are waiting for partners.",
+  "contactAction": "Send email",
+  "footerLicense": "PolyForm Noncommercial 1.0.0, plus a Claude Restriction. Commercial use is not allowed.",
+  "imageError": "This screenshot did not load. Refresh the page to try again.",
+  "configError": "The site cannot start because the contact email is missing."
+}
