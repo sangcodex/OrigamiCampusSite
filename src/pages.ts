@@ -1,4 +1,12 @@
-export type PageId = "home" | "play" | "online" | "studio" | "download" | "join" | "contact";
+export type PageId =
+  | "home"
+  | "play"
+  | "online"
+  | "studio"
+  | "history"
+  | "download"
+  | "join"
+  | "contact";
 
 export function isPageId(value: string | undefined): value is PageId {
   return (
@@ -6,6 +14,7 @@ export function isPageId(value: string | undefined): value is PageId {
     value === "play" ||
     value === "online" ||
     value === "studio" ||
+    value === "history" ||
     value === "download" ||
     value === "join" ||
     value === "contact"
@@ -19,6 +28,7 @@ export function documentTitleFor(
     readonly documentPlay: string;
     readonly documentOnline: string;
     readonly documentStudio: string;
+    readonly documentHistory: string;
     readonly documentDownload: string;
     readonly documentJoin: string;
     readonly documentContact: string;
@@ -33,6 +43,8 @@ export function documentTitleFor(
       return titles.documentOnline;
     case "studio":
       return titles.documentStudio;
+    case "history":
+      return titles.documentHistory;
     case "download":
       return titles.documentDownload;
     case "join":

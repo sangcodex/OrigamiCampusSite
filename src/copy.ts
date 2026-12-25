@@ -249,6 +249,82 @@ export type StudioCopy = {
   readonly cophoto: CoPhotoCopy;
 };
 
+export type HistoryStatCopy = {
+  readonly value: string;
+  readonly label: string;
+  readonly detail: string;
+};
+
+export type HistoryMottoCharCopy = {
+  readonly glyph: string;
+  readonly meaning: string;
+};
+
+export type HistoryChapterCopy = {
+  readonly id: string;
+  readonly number: string;
+  readonly period: string;
+  readonly title: string;
+  readonly location: string;
+  readonly milestone: string;
+  readonly body: string;
+};
+
+export type HistoryCampusLineageCopy = {
+  readonly id: string;
+  readonly era: string;
+  readonly name: string;
+  readonly address: string;
+  readonly tag: string;
+  readonly body: string;
+};
+
+export type HistoryKeycapCopy = {
+  readonly key: string;
+  readonly label: string;
+};
+
+export type HistoryCopy = {
+  readonly kicker: string;
+  readonly title: string;
+  readonly lead: string;
+  readonly mottoKicker: string;
+  readonly mottoTitle: string;
+  readonly mottoSubtitle: string;
+  readonly mottoProvenance: string;
+  readonly mottoChars: readonly HistoryMottoCharCopy[];
+  readonly statsAriaLabel: string;
+  readonly stats: readonly HistoryStatCopy[];
+  readonly galleryKicker: string;
+  readonly galleryTitle: string;
+  readonly galleryLead: string;
+  readonly tablistAriaLabel: string;
+  readonly chapterBadgeLabel: string;
+  readonly locationLabel: string;
+  readonly milestoneLabel: string;
+  readonly prevChapter: string;
+  readonly nextChapter: string;
+  readonly chapters: readonly HistoryChapterCopy[];
+  readonly campusesKicker: string;
+  readonly campusesTitle: string;
+  readonly campusesLead: string;
+  readonly campuses: readonly HistoryCampusLineageCopy[];
+  readonly callout3dBadge: string;
+  readonly callout3dTitle: string;
+  readonly callout3dBody: string;
+  readonly callout3dKeycaps: readonly HistoryKeycapCopy[];
+  readonly callout3dDownloadCta: string;
+  readonly callout3dStudioCta: string;
+  readonly cocreateBadge: string;
+  readonly cocreateTitle: string;
+  readonly cocreateBody: string;
+  readonly cocreateSchools: readonly string[];
+  readonly cocreateJoinCta: string;
+  readonly cocreateCampusesCta: string;
+  readonly disclaimerLabel: string;
+  readonly disclaimerBody: string;
+};
+
 export type SiteCopy = {
   readonly lang: string;
   readonly title: string;
@@ -257,6 +333,7 @@ export type SiteCopy = {
   readonly navPlay: string;
   readonly navOnline: string;
   readonly navStudio: string;
+  readonly navHistory: string;
   readonly navDownload: string;
   readonly navJoin: string;
   readonly navContact: string;
@@ -303,6 +380,7 @@ export type SiteCopy = {
   readonly documentPlay: string;
   readonly documentOnline: string;
   readonly documentStudio: string;
+  readonly documentHistory: string;
   readonly documentDownload: string;
   readonly documentJoin: string;
   readonly documentContact: string;
@@ -341,6 +419,7 @@ export type SiteCopy = {
   readonly imageError: string;
   readonly configError: string;
   readonly studio: StudioCopy;
+  readonly history: HistoryCopy;
 };
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -729,6 +808,147 @@ function readStudioCopy(record: Record<string, unknown>): StudioCopy {
   };
 }
 
+function readStringList(value: unknown, key: string): readonly string[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error(`copy field ${key} is missing`);
+  }
+  return value.map((item, index) => {
+    if (typeof item !== "string" || item.length === 0) {
+      throw new Error(`copy ${key}[${index}] is invalid`);
+    }
+    return item;
+  });
+}
+
+function readHistoryStats(value: unknown): readonly HistoryStatCopy[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error("copy field history.stats is missing");
+  }
+  return value.map((item, index) => {
+    if (!isRecord(item)) {
+      throw new Error(`copy history.stats[${index}] is invalid`);
+    }
+    return {
+      value: readString(item, "value"),
+      label: readString(item, "label"),
+      detail: readString(item, "detail"),
+    };
+  });
+}
+
+function readHistoryMottoChars(value: unknown): readonly HistoryMottoCharCopy[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error("copy field history.mottoChars is missing");
+  }
+  return value.map((item, index) => {
+    if (!isRecord(item)) {
+      throw new Error(`copy history.mottoChars[${index}] is invalid`);
+    }
+    return {
+      glyph: readString(item, "glyph"),
+      meaning: readString(item, "meaning"),
+    };
+  });
+}
+
+function readHistoryChapters(value: unknown): readonly HistoryChapterCopy[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error("copy field history.chapters is missing");
+  }
+  return value.map((item, index) => {
+    if (!isRecord(item)) {
+      throw new Error(`copy history.chapters[${index}] is invalid`);
+    }
+    return {
+      id: readString(item, "id"),
+      number: readString(item, "number"),
+      period: readString(item, "period"),
+      title: readString(item, "title"),
+      location: readString(item, "location"),
+      milestone: readString(item, "milestone"),
+      body: readString(item, "body"),
+    };
+  });
+}
+
+function readHistoryCampuses(value: unknown): readonly HistoryCampusLineageCopy[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error("copy field history.campuses is missing");
+  }
+  return value.map((item, index) => {
+    if (!isRecord(item)) {
+      throw new Error(`copy history.campuses[${index}] is invalid`);
+    }
+    return {
+      id: readString(item, "id"),
+      era: readString(item, "era"),
+      name: readString(item, "name"),
+      address: readString(item, "address"),
+      tag: readString(item, "tag"),
+      body: readString(item, "body"),
+    };
+  });
+}
+
+function readHistoryKeycaps(value: unknown): readonly HistoryKeycapCopy[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error("copy field history.callout3dKeycaps is missing");
+  }
+  return value.map((item, index) => {
+    if (!isRecord(item)) {
+      throw new Error(`copy history.callout3dKeycaps[${index}] is invalid`);
+    }
+    return {
+      key: readString(item, "key"),
+      label: readString(item, "label"),
+    };
+  });
+}
+
+function readHistoryCopy(record: Record<string, unknown>): HistoryCopy {
+  const history = readRecord(record, "history");
+  return {
+    kicker: readString(history, "kicker"),
+    title: readString(history, "title"),
+    lead: readString(history, "lead"),
+    mottoKicker: readString(history, "mottoKicker"),
+    mottoTitle: readString(history, "mottoTitle"),
+    mottoSubtitle: readString(history, "mottoSubtitle"),
+    mottoProvenance: readString(history, "mottoProvenance"),
+    mottoChars: readHistoryMottoChars(history["mottoChars"]),
+    statsAriaLabel: readString(history, "statsAriaLabel"),
+    stats: readHistoryStats(history["stats"]),
+    galleryKicker: readString(history, "galleryKicker"),
+    galleryTitle: readString(history, "galleryTitle"),
+    galleryLead: readString(history, "galleryLead"),
+    tablistAriaLabel: readString(history, "tablistAriaLabel"),
+    chapterBadgeLabel: readString(history, "chapterBadgeLabel"),
+    locationLabel: readString(history, "locationLabel"),
+    milestoneLabel: readString(history, "milestoneLabel"),
+    prevChapter: readString(history, "prevChapter"),
+    nextChapter: readString(history, "nextChapter"),
+    chapters: readHistoryChapters(history["chapters"]),
+    campusesKicker: readString(history, "campusesKicker"),
+    campusesTitle: readString(history, "campusesTitle"),
+    campusesLead: readString(history, "campusesLead"),
+    campuses: readHistoryCampuses(history["campuses"]),
+    callout3dBadge: readString(history, "callout3dBadge"),
+    callout3dTitle: readString(history, "callout3dTitle"),
+    callout3dBody: readString(history, "callout3dBody"),
+    callout3dKeycaps: readHistoryKeycaps(history["callout3dKeycaps"]),
+    callout3dDownloadCta: readString(history, "callout3dDownloadCta"),
+    callout3dStudioCta: readString(history, "callout3dStudioCta"),
+    cocreateBadge: readString(history, "cocreateBadge"),
+    cocreateTitle: readString(history, "cocreateTitle"),
+    cocreateBody: readString(history, "cocreateBody"),
+    cocreateSchools: readStringList(history["cocreateSchools"], "history.cocreateSchools"),
+    cocreateJoinCta: readString(history, "cocreateJoinCta"),
+    cocreateCampusesCta: readString(history, "cocreateCampusesCta"),
+    disclaimerLabel: readString(history, "disclaimerLabel"),
+    disclaimerBody: readString(history, "disclaimerBody"),
+  };
+}
+
 export function parseCopy(value: unknown): SiteCopy {
   if (!isRecord(value)) {
     throw new Error("copy payload is invalid");
@@ -741,6 +961,7 @@ export function parseCopy(value: unknown): SiteCopy {
     navPlay: readString(value, "navPlay"),
     navOnline: readString(value, "navOnline"),
     navStudio: readString(value, "navStudio"),
+    navHistory: readString(value, "navHistory"),
     navDownload: readString(value, "navDownload"),
     navJoin: readString(value, "navJoin"),
     navContact: readString(value, "navContact"),
@@ -787,6 +1008,7 @@ export function parseCopy(value: unknown): SiteCopy {
     documentPlay: readString(value, "documentPlay"),
     documentOnline: readString(value, "documentOnline"),
     documentStudio: readString(value, "documentStudio"),
+    documentHistory: readString(value, "documentHistory"),
     documentDownload: readString(value, "documentDownload"),
     documentJoin: readString(value, "documentJoin"),
     documentContact: readString(value, "documentContact"),
@@ -825,6 +1047,7 @@ export function parseCopy(value: unknown): SiteCopy {
     imageError: readString(value, "imageError"),
     configError: readString(value, "configError"),
     studio: readStudioCopy(value),
+    history: readHistoryCopy(value),
   };
 }
 

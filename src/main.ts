@@ -2,6 +2,7 @@ import { readSiteConfig } from "./config";
 import { copyFor, type Locale } from "./copy";
 import { renderContact } from "./contact-page";
 import { renderDownload, type DownloadView } from "./download-page";
+import { renderHistory } from "./history-page";
 import { renderHome } from "./home-page";
 import { renderJoin } from "./join-page";
 import { renderOnline } from "./online-page";
@@ -53,6 +54,10 @@ async function mount(): Promise<void> {
   if (firstCampus === undefined) {
     throw new Error("campus copy is empty");
   }
+  const firstHistoryChapter = copyFor("zh").history.chapters[0];
+  if (firstHistoryChapter === undefined) {
+    throw new Error("history copy is empty");
+  }
 
   const initialTheme = readTheme();
   let studioModule: StudioModule | null = null;
@@ -67,11 +72,13 @@ async function mount(): Promise<void> {
     locale: Locale;
     theme: Theme;
     campusId: string;
+    historyChapterId: string;
     download: DownloadView;
   } = {
     locale: readLocale(),
     theme: initialTheme,
     campusId: firstCampus.id,
+    historyChapterId: firstHistoryChapter.id,
     download: { status: "loading" },
   };
 
@@ -99,6 +106,16 @@ async function mount(): Promise<void> {
         throw new Error("campus copy is empty");
       }
       state.campusId = fallback.id;
+    }
+    const chapterExists = copy.history.chapters.some(
+      (chapter) => chapter.id === state.historyChapterId,
+    );
+    if (!chapterExists) {
+      const fallbackChapter = copy.history.chapters[0];
+      if (fallbackChapter === undefined) {
+        throw new Error("history copy is empty");
+      }
+      state.historyChapterId = fallbackChapter.id;
     }
     const main = renderShell(
       root,
@@ -132,6 +149,12 @@ async function mount(): Promise<void> {
         if (studioModule !== null && studioState !== null) {
           activeCleanup = studioModule.renderStudio(main, copy, studioState);
         }
+        break;
+      case "history":
+        renderHistory(main, copy, state.historyChapterId, (chapterId) => {
+          state.historyChapterId = chapterId;
+          draw();
+        });
         break;
       case "download":
         renderDownload(main, copy, state.download, () => {

@@ -51,6 +51,7 @@ export function renderShell(
     ["./play.html", copy.navPlay, "play"],
     ["./online.html", copy.navOnline, "online"],
     ["./studio.html", copy.navStudio, "studio"],
+    ["./history.html", copy.navHistory, "history"],
     ["./download.html", copy.navDownload, "download"],
     ["./join.html", copy.navJoin, "join"],
     ["./contact.html", copy.navContact, "contact"],

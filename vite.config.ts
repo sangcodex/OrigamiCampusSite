@@ -98,6 +98,7 @@ export default defineConfig(({ command, mode }) => {
           join: resolve(process.cwd(), "join.html"),
           contact: resolve(process.cwd(), "contact.html"),
           studio: resolve(process.cwd(), "studio.html"),
+          history: resolve(process.cwd(), "history.html"),
         },
         output: {
           manualChunks: (id) => {

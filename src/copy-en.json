@@ -6,6 +6,7 @@
   "navPlay": "Play",
   "navOnline": "Play online",
   "navStudio": "3D Studio",
+  "navHistory": "History Hall",
   "navDownload": "Download",
   "navJoin": "Join",
   "navContact": "Contact",
@@ -105,6 +106,7 @@
   "documentPlay": "Origami Campus · Play and campuses",
   "documentOnline": "Origami Campus · Play online",
   "documentStudio": "Origami Campus · 3D Naiwa & DIY Studio",
+  "documentHistory": "Origami Campus · History Hall",
   "documentDownload": "Origami Campus · Download",
   "documentJoin": "Origami Campus · Join",
   "documentContact": "Origami Campus · Feedback and contact",
@@ -674,5 +676,201 @@
       "clubWaitingHint": "Syncing 3D club studio room…",
       "activeModelPrefix": "Featured 3D model: "
     }
+  },
+  "history": {
+    "kicker": "University History Hall · Inaugural Wing",
+    "title": "Zhejiang Gongshang University History Hall (1911–Present)",
+    "lead": "Founded on March 15, 1911 as the Hangzhou Secondary Commercial School, Zhejiang Gongshang University pioneered modern commercial education in Zhejiang and ranks among China's earliest specialized business schools. As the inaugural wing of Origami Campus, this hall preserves over a century of verified public history across eight chronological chapters and three heritage campuses.",
+    "mottoKicker": "University Motto · ZJSU",
+    "mottoTitle": "诚毅勤朴",
+    "mottoSubtitle": "Sincerity · Perseverance · Diligence · Simplicity",
+    "mottoProvenance": "Founded March 15, 1911 · Huangcuyuan Lane, Mashi Street, Hangzhou",
+    "mottoChars": [
+      {
+        "glyph": "诚",
+        "meaning": "Sincerity & Integrity"
+      },
+      {
+        "glyph": "毅",
+        "meaning": "Perseverance & Resolve"
+      },
+      {
+        "glyph": "勤",
+        "meaning": "Diligence & Effort"
+      },
+      {
+        "glyph": "朴",
+        "meaning": "Simplicity & Truth-Seeking"
+      }
+    ],
+    "statsAriaLabel": "Zhejiang Gongshang University heritage highlights",
+    "stats": [
+      {
+        "label": "Founded",
+        "value": "Mar 15, 1911",
+        "detail": "Hangzhou Secondary Commercial School established"
+      },
+      {
+        "label": "Century Lineage",
+        "value": "16 Names · 12 Relocations",
+        "detail": "Pioneer of modern commercial education in Zhejiang"
+      },
+      {
+        "label": "Campus Heritage",
+        "value": "3 Memory Campuses",
+        "detail": "Jiaogong Road · Xiasha Main · Tonglu"
+      },
+      {
+        "label": "Exhibition Plan",
+        "value": "8 Historic Chapters",
+        "detail": "Following the 2021 110th-Anniversary History Hall"
+      }
+    ],
+    "galleryKicker": "Chronological Exhibition · 1911–Present",
+    "galleryTitle": "Eight Chapters of University History",
+    "galleryLead": "Structured along the main storyline of the new University History Hall inaugurated in May 2021 for the 110th anniversary, tracing each era from 1911 to the present.",
+    "tablistAriaLabel": "Eight historical chapters of Zhejiang Gongshang University",
+    "chapterBadgeLabel": "Chapter",
+    "locationLabel": "Historic Site",
+    "milestoneLabel": "Key Milestone",
+    "prevChapter": "Previous chapter",
+    "nextChapter": "Next chapter",
+    "chapters": [
+      {
+        "id": "ch01",
+        "number": "01",
+        "period": "1911–1913",
+        "title": "Founding & Industry-Oriented Education",
+        "location": "Huangcuyuan Lane, Mashi Street, Hangzhou",
+        "milestone": "March 15, 1911: Hangzhou Secondary Commercial School founded · Registered by Ministry of Education in July",
+        "body": "On March 15, 1911 (the 3rd year of Xuantong in the Qing Dynasty), the Hangzhou Commercial Studies Association raised funds to establish the Hangzhou Secondary Commercial School at Huangcuyuan Lane on Mashi Street. Officially registered by the Ministry of Education in July of the same year, it opened modern commercial education in Zhejiang and became one of China's earliest specialized business schools."
+      },
+      {
+        "id": "ch02",
+        "number": "02",
+        "period": "1913–1929",
+        "title": "Turbulent Years & Reform for Survival",
+        "location": "Hangzhou",
+        "milestone": "Renamed Zhejiang Public Secondary Commercial School and Zhejiang Provincial Grade-A Commercial School",
+        "body": "Through the turbulent early Republic years, the school was sequentially renamed Zhejiang Public Secondary Commercial School and Zhejiang Provincial Grade-A Commercial School. Amid internal and external upheaval, faculty and students held fast to their founding mission of serving industry through practical commercial scholarship."
+      },
+      {
+        "id": "ch03",
+        "number": "03",
+        "period": "1929–1942",
+        "title": "Through Upheaval & Wartime Relocation",
+        "location": "Relocated across Zhejiang",
+        "milestone": "Evolved into Zhejiang Provincial Senior Commercial Vocational School · Sustained teaching through wartime relocations",
+        "body": "The institution evolved into the Zhejiang Provincial Senior Commercial Vocational School. After the outbreak of the War of Resistance, the school endured repeated relocations and austere wartime conditions, yet kept classes running without interruption—preserving its scholarly lineage through hardship."
+      },
+      {
+        "id": "ch04",
+        "number": "04",
+        "period": "1942–1953",
+        "title": "Postwar Renewal & Breaking New Ground",
+        "location": "Postwar Restoration in Hangzhou",
+        "milestone": "Postwar restoration & reorganization · Renamed Zhejiang Hangzhou Commercial School in January 1953",
+        "body": "Emerging from years of conflict, the school restored its campus and reorganized its curriculum to carry forward its commercial heritage. In January 1953, it was renamed Zhejiang Hangzhou Commercial School, entering a new era of specialized commercial education in the People's Republic."
+      },
+      {
+        "id": "ch05",
+        "number": "05",
+        "period": "1953–1963",
+        "title": "Early PRC & Renewing the Commercial Lineage",
+        "location": "Jiaogong Road, Hangzhou (from summer 1960)",
+        "milestone": "Moved to Jiaogong Road in summer 1960 · Placed under the Ministry of Commerce as Hangzhou Commercial School in 1963",
+        "body": "In the summer of 1960, the main campus relocated to Jiaogong Road in Hangzhou. In 1963, the school was placed under the former Ministry of Commerce and renamed Hangzhou Commercial School, deepening its training of specialized finance, trade, and commerce professionals."
+      },
+      {
+        "id": "ch06",
+        "number": "06",
+        "period": "1963–1978",
+        "title": "Winds of Change & Pressing Forward",
+        "location": "Jiaogong Road, Hangzhou",
+        "milestone": "Safeguarded commercial education traditions and prepared the ground for university elevation",
+        "body": "Through a complex and shifting period, teachers and students continued to safeguard the core flame of commercial scholarship and rigorous training, quietly building the academic foundation that made undergraduate elevation possible after reform and opening-up."
+      },
+      {
+        "id": "ch07",
+        "number": "07",
+        "period": "1978–2004",
+        "title": "Building Foundations & Gathering Momentum",
+        "location": "Jiaogong Road · Tonglu Lineage (1999) · Xiasha Main Campus (2003)",
+        "milestone": "May 1980: Established Hangzhou Institute of Commerce · 1998 joint governance transition · Sept 2003: Xiasha Campus opened",
+        "body": "In May 1980, with State Council approval, Hangzhou Institute of Commerce was formally established, opening a new undergraduate era; in 1985, the headquarters moved to Jiaogong Road. In 1998, administration transitioned from the former Ministry of Internal Trade to central-provincial co-construction with local leadership, followed by mergers with Hangzhou Applied Engineering School, Hangzhou Chemical Industry School, and Zhejiang Provincial Institute of Political Science and Law Cadres. Its independent college (today's Tonglu Campus) was founded in 1999, and the Xiasha main campus officially opened in September 2003."
+      },
+      {
+        "id": "ch08",
+        "number": "08",
+        "period": "2004–Present",
+        "title": "Qiantang Tides & Setting Sail into a New Century",
+        "location": "Xiasha Main Campus · Jiaogong Road · Tonglu",
+        "milestone": "May 2004: Renamed Zhejiang Gongshang University · May 2021: 110th Anniversary History Hall · 2023: Zhejiang Double First-Class 196 Project",
+        "body": "In May 2004, with Ministry of Education approval, the university was formally renamed Zhejiang Gongshang University. In 2015 it became jointly supported by the Zhejiang Provincial Government, the Ministry of Commerce, and the Ministry of Education; in 2017 it was named a Zhejiang Key Construction University; in May 2021, for its 110th anniversary, the 110th Anniversary Commemorative Wall and new University History Hall opened; and in 2023 it entered Zhejiang's Double First-Class 196 Project."
+      }
+    ],
+    "campusesKicker": "Spatial Lineage · Living Memory",
+    "campusesTitle": "Three-Campus Memory Lineage",
+    "campusesLead": "From the historic lanes of Jiaogong Road in Xihu District to the modern Qiantang main campus in Xiasha and the riverside academy in Tonglu, three campuses anchor ZJSU's shared memory.",
+    "campuses": [
+      {
+        "id": "jiaogong",
+        "era": "1960 · 1985",
+        "tag": "Historic Roots",
+        "name": "Jiaogong Road Campus",
+        "address": "No. 149 Jiaogong Road, Xihu District, Hangzhou",
+        "body": "From 1960 and 1985 onward, Jiaogong Road carried the core academic memory of Hangzhou Commercial School and Hangzhou Institute of Commerce across generations of alumni."
+      },
+      {
+        "id": "xiasha",
+        "era": "2003 Opening · 2021 New Hall",
+        "tag": "Main Campus · History Hall",
+        "name": "Xiasha Campus",
+        "address": "No. 18 Xuezheng Street, Qiantang District, Hangzhou",
+        "body": "Officially opened in September 2003 as the main campus. In May 2021, the 110th Anniversary Commemorative Wall and new University History Hall opened here—and it serves as Origami Campus's built-in main stage."
+      },
+      {
+        "id": "tonglu",
+        "era": "1999 Independent College",
+        "tag": "Waterside Academy",
+        "name": "Tonglu Campus (Hangzhou College of Commerce)",
+        "address": "No. 66 Huancheng South Road, Tonglu County, Hangzhou",
+        "body": "Tracing its independent college lineage to 1999 and set beside the hills and waters of Tonglu, carrying the ZJSU motto into a vibrant residential college campus."
+      }
+    ],
+    "callout3dBadge": "Unity Desktop Build · Full-3D Exhibition",
+    "callout3dTitle": "Press I to Walk Inside the In-Game 3D History Hall",
+    "callout3dBody": "In the Origami Campus Unity desktop build, press I at any time to step straight inside the Full-3D Commemorative History Hall—stroll past all eight chronological panels and the motto plaque, press [P] to snap 3D commemorative photos inside the gallery, or press [C] for a real-person × 3D Co-Photo keepsake.",
+    "callout3dKeycaps": [
+      {
+        "key": "I",
+        "label": "Enter / Exit Full-3D History Hall"
+      },
+      {
+        "key": "P",
+        "label": "3D Commemorative Gallery Photo"
+      },
+      {
+        "key": "C",
+        "label": "Real-Person × 3D Co-Photo"
+      }
+    ],
+    "callout3dDownloadCta": "Download Unity Desktop",
+    "callout3dStudioCta": "Open 3D Studio & Co-Photo",
+    "cocreateBadge": "Multi-University Co-Creation · Open History Packs",
+    "cocreateTitle": "Co-Create Your University's History Wing",
+    "cocreateBody": "Zhejiang Gongshang University is the inaugural wing of the History Hall. We warmly invite students, alumni, and history enthusiasts from GDUT, YNU, SCUT, GDUFE, XISU, and universities worldwide to curate verified, public-source history packs for their own alma mater.",
+    "cocreateSchools": [
+      "GDUT",
+      "YNU",
+      "SCUT",
+      "GDUFE",
+      "XISU",
+      "More Universities Worldwide"
+    ],
+    "cocreateJoinCta": "Co-Create via Join Page",
+    "cocreateCampusesCta": "Explore All 15 Campuses",
+    "disclaimerLabel": "Public-Source Attribution",
+    "disclaimerBody": "All dates, school names, motto explanations, and campus notes on this page are curated strictly from publicly published official materials of Zhejiang Gongshang University (zjgsu.edu.cn) for open, non-confidential cultural commemoration."
   }
 }

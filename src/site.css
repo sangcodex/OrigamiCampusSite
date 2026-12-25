@@ -28,6 +28,15 @@
   --club-plant: oklch(50% 0.12 150);
   --club-lantern: oklch(64% 0.13 355);
   --club-statue: oklch(55% 0.17 28);
+  --history-crimson: oklch(44% 0.16 24);
+  --history-crimson-soft: oklch(95.5% 0.028 28);
+  --history-crimson-ink: oklch(98.5% 0.012 95);
+  --history-seal-text: oklch(40% 0.165 24);
+  --history-gold: oklch(62% 0.125 78);
+  --history-gold-text: oklch(44% 0.105 72);
+  --history-gold-soft: oklch(95.4% 0.036 86);
+  --history-plaque-bg: oklch(97.8% 0.022 89);
+  --history-plaque-frame: oklch(74% 0.08 78);
 }
 
 :root[data-theme="dark"] {
@@ -59,6 +68,15 @@
   --club-plant: oklch(72% 0.12 150);
   --club-lantern: oklch(76% 0.12 355);
   --club-statue: oklch(74% 0.15 28);
+  --history-crimson: oklch(66% 0.16 25);
+  --history-crimson-soft: oklch(28% 0.062 24);
+  --history-crimson-ink: oklch(16% 0.02 255);
+  --history-seal-text: oklch(91% 0.06 78);
+  --history-gold: oklch(76% 0.12 80);
+  --history-gold-text: oklch(82% 0.11 82);
+  --history-gold-soft: oklch(28% 0.042 75);
+  --history-plaque-bg: oklch(21.5% 0.024 255);
+  --history-plaque-frame: oklch(52% 0.078 78);
 }
 
 :root[data-theme="night"] {
@@ -90,6 +108,15 @@
   --club-plant: oklch(72% 0.11 152);
   --club-lantern: oklch(78% 0.11 355);
   --club-statue: oklch(78% 0.12 75);
+  --history-crimson: oklch(68% 0.145 28);
+  --history-crimson-soft: oklch(25% 0.058 24);
+  --history-crimson-ink: oklch(16% 0.03 250);
+  --history-seal-text: oklch(90% 0.075 80);
+  --history-gold: oklch(79% 0.125 80);
+  --history-gold-text: oklch(84% 0.115 82);
+  --history-gold-soft: oklch(25.5% 0.048 76);
+  --history-plaque-bg: oklch(19.5% 0.032 250);
+  --history-plaque-frame: oklch(56% 0.085 78);
 }
 
 :root {
@@ -1946,5 +1973,582 @@ footer {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* --- Standalone University History Hall --- */
+
+.history-hero {
+  display: grid;
+  gap: var(--space-8);
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-12);
+  align-items: start;
+}
+
+.history-hero-copy {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.history-hero-copy .lead {
+  margin-top: 0;
+}
+
+.history-kicker {
+  color: var(--history-crimson);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.history-title {
+  margin-top: 0;
+}
+
+.history-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-2) 0 0;
+}
+
+.history-stat-card {
+  padding: var(--space-4);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  border-top: 0.1875rem solid var(--history-gold);
+  display: grid;
+  gap: var(--space-1);
+}
+
+.history-stat-label {
+  font-size: var(--text-xs);
+  color: var(--history-gold-text);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.history-stat-value {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.history-stat-detail {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+}
+
+.history-motto-card {
+  padding: var(--space-3);
+  background: var(--history-plaque-bg);
+  border: 0.125rem solid var(--history-crimson);
+  box-shadow: 0 0.5rem 1.5rem oklch(0% 0 0 / 0.06);
+  min-width: 0;
+}
+
+.history-motto-inner {
+  padding: var(--space-6);
+  border: 0.0625rem solid var(--history-plaque-frame);
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  text-align: center;
+}
+
+.history-motto-kicker {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--history-gold-text);
+}
+
+.history-motto-seal {
+  width: 100%;
+  padding: var(--space-6) var(--space-4);
+  background: var(--history-crimson-soft);
+  border: 0.125rem solid var(--history-crimson);
+  box-shadow:
+    inset 0 0 0 0.25rem var(--history-plaque-bg),
+    inset 0 0 0 0.3125rem var(--history-plaque-frame);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.history-motto-text {
+  font-family: var(--serif);
+  font-size: clamp(2.1rem, 4.4vw, 2.85rem);
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  padding-left: 0.28em;
+  line-height: 1.15;
+  color: var(--history-seal-text);
+}
+
+.history-motto-subtitle {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  color: var(--history-gold-text);
+  font-weight: 600;
+}
+
+.history-motto-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.history-motto-item {
+  padding: var(--space-3) var(--space-2);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.history-motto-glyph {
+  display: inline-grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  flex-shrink: 0;
+  font-family: var(--serif);
+  font-size: var(--text-base);
+  font-weight: 700;
+  background: var(--history-crimson);
+  color: var(--history-crimson-ink);
+}
+
+.history-motto-meaning {
+  font-size: var(--text-xs);
+  color: var(--ink);
+  font-weight: 600;
+  text-align: left;
+  line-height: 1.3;
+}
+
+.history-motto-provenance {
+  width: 100%;
+  padding-top: var(--space-3);
+  border-top: 0.0625rem solid var(--line);
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+}
+
+.history-section {
+  border-top: 0.0625rem solid var(--line);
+}
+
+.history-section h2 {
+  margin-top: var(--space-2);
+}
+
+.history-timeline-tabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+  gap: var(--space-2);
+  margin-top: var(--space-8);
+}
+
+.history-tab {
+  min-height: var(--touch);
+  padding: var(--space-3);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  display: grid;
+  gap: var(--space-1);
+  text-align: left;
+  align-content: start;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.history-tab:hover {
+  border-color: var(--history-gold);
+}
+
+.history-tab[aria-selected="true"] {
+  background: var(--history-crimson);
+  border-color: var(--history-crimson);
+  color: var(--history-crimson-ink);
+}
+
+.history-tab-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.history-tab-num {
+  font-family: var(--serif);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  padding: 0.1rem 0.4rem;
+  background: var(--history-gold-soft);
+  color: var(--history-gold-text);
+  border: 0.0625rem solid var(--history-plaque-frame);
+}
+
+.history-tab[aria-selected="true"] .history-tab-num {
+  background: var(--history-crimson-ink);
+  color: var(--history-crimson);
+  border-color: var(--history-crimson-ink);
+}
+
+.history-tab-period {
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.history-tab[aria-selected="true"] .history-tab-period {
+  color: var(--history-crimson-ink);
+}
+
+.history-tab-title {
+  font-family: var(--serif);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.history-reader {
+  margin-top: var(--space-6);
+  padding: var(--space-6);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  border-left: 0.3125rem solid var(--history-crimson);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.history-reader-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.history-chapter-badge {
+  padding: var(--space-1) var(--space-3);
+  background: var(--history-crimson);
+  color: var(--history-crimson-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-period-pill {
+  padding: var(--space-1) var(--space-3);
+  background: var(--history-gold-soft);
+  border: 0.0625rem solid var(--history-plaque-frame);
+  color: var(--history-gold-text);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-location-tag {
+  padding: var(--space-1) var(--space-3);
+  background: var(--paper-deep);
+  border: 0.0625rem solid var(--line);
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+}
+
+.history-reader-title {
+  font-size: clamp(var(--text-xl), 2.8vw, var(--text-2xl));
+  color: var(--ink);
+}
+
+.history-milestone {
+  padding: var(--space-3) var(--space-4);
+  background: var(--history-gold-soft);
+  border: 0.0625rem solid var(--history-plaque-frame);
+  border-left: 0.25rem solid var(--history-gold);
+  display: grid;
+  gap: var(--space-1);
+}
+
+.history-milestone-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--history-gold-text);
+}
+
+.history-milestone-text {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.history-reader-body {
+  max-width: 72ch;
+  font-size: var(--text-base);
+  line-height: 1.75;
+  color: var(--ink);
+}
+
+.history-progress-rail {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+}
+
+.history-progress-pip {
+  height: 0.25rem;
+  background: var(--line);
+}
+
+.history-progress-pip.is-visited {
+  background: var(--history-gold);
+}
+
+.history-progress-pip.is-active {
+  background: var(--history-crimson);
+}
+
+.history-reader-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 0.0625rem solid var(--line);
+}
+
+.history-nav-btn {
+  margin-top: 0;
+}
+
+.history-nav-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
+}
+
+.history-reader-counter {
+  font-family: var(--serif);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--history-gold-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.history-campus-grid {
+  display: grid;
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+  padding: 0;
+  list-style: none;
+}
+
+.history-campus-card {
+  padding: var(--space-6);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  border-top: 0.25rem solid var(--history-crimson);
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.history-campus-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.history-campus-era {
+  padding: var(--space-1) var(--space-2);
+  background: var(--history-gold-soft);
+  border: 0.0625rem solid var(--history-plaque-frame);
+  color: var(--history-gold-text);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-campus-tag {
+  font-size: var(--text-xs);
+  color: var(--history-crimson);
+  font-weight: 600;
+}
+
+.history-campus-name {
+  font-size: var(--text-xl);
+}
+
+.history-campus-address {
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+  padding-bottom: var(--space-2);
+  border-bottom: 0.0625rem dashed var(--line);
+}
+
+.history-campus-body {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.history-callout-grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.history-callout-card {
+  padding: var(--space-6);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+}
+
+.history-callout-3d {
+  border-left: 0.3125rem solid var(--history-crimson);
+}
+
+.history-callout-cocreate {
+  border-left: 0.3125rem solid var(--history-gold);
+}
+
+.history-callout-badge {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--history-gold-text);
+}
+
+.history-callout-title {
+  font-size: var(--text-xl);
+}
+
+.history-callout-body {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.history-callout-card .actions {
+  margin-top: var(--space-2);
+}
+
+.history-keycaps {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.history-keycap-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--paper-deep);
+  border: 0.0625rem solid var(--line);
+}
+
+.history-kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2rem;
+  height: 2rem;
+  padding-inline: var(--space-2);
+  background: var(--history-plaque-bg);
+  border: 0.0625rem solid var(--history-crimson);
+  box-shadow: inset 0 -0.125rem 0 var(--history-plaque-frame);
+  color: var(--history-crimson);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.history-keycap-label {
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+
+.history-school-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.history-school-pill {
+  padding: var(--space-1) var(--space-3);
+  background: var(--history-gold-soft);
+  border: 0.0625rem solid var(--history-plaque-frame);
+  color: var(--ink);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.history-disclaimer {
+  margin-top: var(--space-4);
+  padding: var(--space-4) var(--space-6);
+  background: var(--paper);
+  border: 0.0625rem solid var(--line);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.history-disclaimer-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--history-gold-text);
+}
+
+.history-disclaimer-body {
+  font-size: var(--text-xs);
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+@media (min-width: 48rem) {
+  .history-callout-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .history-reader {
+    padding: var(--space-8);
+  }
+}
+
+@media (min-width: 56rem) {
+  .history-hero {
+    grid-template-columns: minmax(0, 1.32fr) minmax(20rem, 0.92fr);
+  }
+
+  .history-timeline-tabs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .history-campus-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
