@@ -50,6 +50,7 @@ export function renderShell(
     ["./", copy.navHome, "home"],
     ["./play.html", copy.navPlay, "play"],
     ["./online.html", copy.navOnline, "online"],
+    ["./studio.html", copy.navStudio, "studio"],
     ["./download.html", copy.navDownload, "download"],
     ["./join.html", copy.navJoin, "join"],
     ["./contact.html", copy.navContact, "contact"],

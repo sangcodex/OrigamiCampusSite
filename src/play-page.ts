@@ -40,19 +40,28 @@ export function renderPlay(
   onlineTitle.textContent = copy.onlineTitle;
   const onlineLead = el("p", "lead");
   onlineLead.textContent = copy.onlineLead;
+  const onlineActions = el("div", "actions");
   const onlineLink = el("a", "action");
   onlineLink.href = "./online.html";
   onlineLink.textContent = copy.heroOnline;
-  online.append(onlineTitle, onlineLead, onlineLink);
+  const studioLink = el("a", "action secondary");
+  studioLink.href = "./studio.html";
+  studioLink.textContent = copy.heroStudio;
+  onlineActions.append(onlineLink, studioLink);
+  const onlineNote = el("p", "note");
+  onlineNote.textContent = copy.onlineNote;
+  online.append(onlineTitle, onlineLead, onlineActions, onlineNote);
 
   const campuses = el("section", "block");
+  campuses.id = "campuses";
   const campusesTitle = el("h2");
   campusesTitle.textContent = copy.campusesTitle;
   const campusesLead = el("p", "lead");
   campusesLead.textContent = copy.campusesLead;
   const campusLayout = el("div", "campus-layout");
-  const tabList = el("div", "tabs");
+  const tabList = el("div", "tabs campus-tabs");
   tabList.setAttribute("role", "tablist");
+  tabList.setAttribute("aria-label", copy.campusesTitle);
   const selected = copy.campuses.find((campus) => campus.id === campusId) ?? copy.campuses[0];
   if (selected === undefined) {
     throw new Error("campus copy is empty");
@@ -64,24 +73,33 @@ export function renderPlay(
     tab.id = `tab-${campus.id}`;
     tab.setAttribute("aria-controls", "campus-panel");
     tab.setAttribute("aria-selected", campus.id === selected.id ? "true" : "false");
+    tab.title = `${campus.university} · ${campus.name}`;
     tab.textContent = campus.name;
     tab.addEventListener("click", () => onCampus(campus.id));
     tabList.append(tab);
   }
+
+  const detail = el("div", "campus-detail");
   const panel = el("div", "campus-panel");
   panel.id = "campus-panel";
   panel.setAttribute("role", "tabpanel");
   panel.setAttribute("aria-labelledby", `tab-${selected.id}`);
+  const universityBadge = el("p", "campus-university");
+  universityBadge.textContent = selected.university;
   const campusName = el("h3");
   campusName.textContent = selected.name;
   const campusBody = el("p");
   campusBody.textContent = selected.body;
-  panel.append(campusName, campusBody);
-  campusLayout.append(
-    tabList,
-    panel,
-    shot("./journal.png", copy.shotJournalAlt, copy.shotJournalCaption, copy.imageError),
-  );
+  panel.append(universityBadge, campusName, campusBody);
+
+  const previewSrc = selected.image ?? "./journal.png";
+  const previewAlt = selected.imageAlt ?? copy.shotJournalAlt;
+  const previewCaption = selected.imageCaption ?? copy.shotJournalCaption;
+  const preview = shot(previewSrc, previewAlt, previewCaption, copy.imageError);
+  preview.classList.add("campus-shot");
+
+  detail.append(panel, preview);
+  campusLayout.append(tabList, detail);
   campuses.append(campusesTitle, campusesLead, campusLayout);
   main.append(heading, modes, online, campuses);
 }

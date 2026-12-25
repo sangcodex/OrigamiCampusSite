@@ -5,6 +5,7 @@
   "navHome": "首页",
   "navPlay": "玩法",
   "navOnline": "在线试玩",
+  "navStudio": "3D 工坊",
   "navDownload": "下载",
   "navJoin": "一起做",
   "navContact": "意见与合作",
@@ -19,16 +20,54 @@
   "heroBody": "《折纸高校》要把每一所高校都放进来。欢迎回来，一起来维护这个精神家园。欢迎赞助、支持与合作。你的赞助对我们是巨大的支持。开发不易，模型 token 也很昂贵。",
   "heroAction": "下载游戏",
   "heroOnline": "在线试玩",
+  "heroStudio": "进入 3D 奶娃与合照工坊",
   "heroNote": "不同版本会陆续上传。源码和提示词也在准备公开。",
-  "homePlay": "先看玩法和三座校园",
+  "homePlay": "先看玩法与 15 座校园",
   "homeJoin": "一起开发新学校",
   "homeContact": "意见与合作",
   "shotDayAlt": "纸猫提灯站在下沙校区纸翼门前",
   "shotDayCaption": "下沙校区 · 纸翼门",
   "shotNightAlt": "夜间的下沙校区纸翼门，纸猫提灯站在路边",
+  "homeShowcase": {
+    "kicker": "3D 工坊与多校扩展",
+    "title": "最新 3D 升级与西外双校区",
+    "lead": "现已扩展至 6 所高校 15 座校园，并上线 3D 社团潮玩空间、局域网好友串门合拍、玩家本人 × 3D 奶娃实景合照，以及六种动态天空与多层室内探索体验。",
+    "studioCta": "进入 3D 奶娃与合照工坊",
+    "campusesCta": "查看全部 15 座校园",
+    "shots": [
+      {
+        "src": "./club-studio-3d.png",
+        "alt": "游戏内 3D 社团潮玩空间实拍：北墙三联真实合照相框、暖棕双人沙发与咖啡桌，以及三位奶娃局域网串门合拍并弹出拍照入镜气泡",
+        "caption": "3D 社团潮玩空间 · 北墙 3 联真实合照相框、局域网串门合拍与拍照入镜气泡"
+      },
+      {
+        "src": "./cophoto-showcase.png",
+        "alt": "玩家本人与三位 3D 奶娃在校园斑马线实景合照成片，带暖金滤镜、右上角折页人像框与左下角纪念印章贴纸",
+        "caption": "玩家本人 × 3D 奶娃实景合照 · 暖金滤镜、纪念印章贴纸与游戏内相册装裱"
+      }
+    ],
+    "highlights": [
+      {
+        "name": "6 所高校 · 15 座校园",
+        "body": "涵盖浙江工商大学三校区、广东工业大学四校区、云南大学双校区、华南理工大学（广州国际 & 大学城）、广东财经大学（广州 & 佛山），以及全新收录的西安外国语大学长安与雁塔双校区。"
+      },
+      {
+        "name": "6 种动态天空 & 第一人称环视",
+        "body": "探索模式按 N 切换白天、晚霞、蓝调、夜晚、极光与晨曦六种动态天空；按 C 进入第一人称漫步，乘坐交通工具时亦可自由环视。"
+      },
+      {
+        "name": "6 位纸艺同学 & 20 处校园彩蛋",
+        "body": "借阅证新增醒狮阿柑、观星鹿、荷叶小满、邮差狐、快门熊猫、飞行阿翼六位纸艺同学；华工与广财多层室内校区藏有 20 处互动纸艺彩蛋与楼梯上下层探索。"
+      },
+      {
+        "name": "3D 奶娃工坊、社团空间与实景合照",
+        "body": "在线 360° 检视 29 款 3D 角色、生态与社团家具，一键生成 DIY manifest.json 与 studio_layout.json；游戏内支持 3D 社团空间陈列、局域网串门与本人合照相册装裱。"
+      }
+    ]
+  },
   "spiritTitle": "把每一所高校都放进来",
   "spiritLead": "我们想把每一所高校都折进这本立体书。欢迎回来，一起来维护属于大家的精神家园。",
-  "spiritBody": "浙江工商大学是第一所模型。后面每一所学校，都可以由同学、社团和开发者一起补上自己的校区、故事和回忆。",
+  "spiritBody": "浙江工商大学是第一所模型，如今已有 6 所高校、15 座校园折入书页。后面每一所学校，都可以由同学、社团和开发者一起补上自己的校区、故事和回忆。",
   "sponsorTitle": "欢迎赞助、支持与合作",
   "sponsorLead": "你的赞助对我们来说是巨大的支持。开发不易，模型 token 也很昂贵。有了支持，我们才能继续把更多高校做进去，并把游戏维护下去。",
   "sponsorBody": "欢迎个人、高校和游戏厂商赞助、支持与合作。写信即可联系。",
@@ -56,8 +95,8 @@
   "playTitle": "玩法与校园",
   "onlineTitle": "在线试玩",
   "onlineFrameTitle": "折纸高校-众创版 · 网页试玩",
-  "onlineLead": "《折纸高校-众创版》网页版已经加入在线试玩。选好纸猫或纸偶，填上玩家 ID，就能走进浙江工商大学的立体书。",
-  "onlineNote": "网页版可探索下沙、教工路和桐庐，剧情从下沙出发。首次加载约 174 MiB，需要支持 WebGL 2 与 WebAssembly 的浏览器，建议使用桌面浏览器；触屏请横屏游玩。双人局域网联机请使用安装版。进度保存在当前浏览器。",
+  "onlineLead": "《折纸高校-众创版》网页版可直接在浏览器试玩浙江工商大学内置三校区；点击 3D 工坊还可在线 360° 检视 29 款 3D 模型、规划社团房间并合成实景合照。",
+  "onlineNote": "静态网页试玩版收录浙江工商大学内置三校区（下沙、教工路、桐庐），剧情从下沙出发，首次加载约 174 MiB，需要支持 WebGL 2 与 WebAssembly 的桌面浏览器（触屏请横屏游玩），进度保存在当前浏览器。完整 6 所高校 15 座校园（含西安外国语大学长安与雁塔、广东财经大学广州与佛山、华南理工大学广州国际与大学城、广东工业大学四校区、云南大学双校区），以及 3D 奶娃角色、3D 社团潮玩空间、局域网双人串门与游戏内本人实景合照，请使用 Unity 桌面安装版。",
   "onlineLoading": "正在打开网页试玩。首次加载约 174 MiB，请稍候。",
   "onlineError": "网页试玩没有加载出来。检查网络后再试一次，或在新窗口打开。",
   "onlineRetry": "再试一次",
@@ -65,45 +104,170 @@
   "documentHome": "折纸高校 · 官网",
   "documentPlay": "折纸高校 · 玩法与校园",
   "documentOnline": "折纸高校 · 在线试玩",
+  "documentStudio": "折纸高校 · 3D 奶娃与 DIY 工坊",
   "documentDownload": "折纸高校 · 下载",
   "documentJoin": "折纸高校 · 一起做",
   "documentContact": "折纸高校 · 意见与合作",
-  "modesTitle": "同一张纸上的三种走法",
-  "modesLead": "校园被折小以后，走路、折桥、划船和飞行都还在这张纸上发生。",
+  "modesTitle": "同一张纸上的四种走法",
+  "modesLead": "校园被折小以后，漫步看天、折桥划船、双人联机，以及在立体社团空间与 3D 奶娃合影，都在这张纸上发生。",
   "modes": [
     {
-      "name": "探索",
-      "body": "选个晴天出门，或者让天气与时辰随机决定。提灯散步，走进楼里，沿路收纸印，回到手账看自己走过的地方。"
+      "name": "探索 · 六种天空与第一人称",
+      "body": "在借阅证挑选纸猫、学生或六位新纸艺同学出门。按 N 循环白天、晚霞、蓝调、夜晚、极光、晨曦六种动态天空，按 C 进入第一人称自由环视；在多层校园沿楼梯上下探索，收集纸印与 20 处纸艺彩蛋，回到手账回顾足迹。"
     },
     {
-      "name": "双人 · 局域网",
-      "body": "一人压住纸角，一人把另一头接上。也可以走进双人剧情，一人执火，一人引水。"
+      "name": "双人 · 同屏与局域网",
+      "body": "一人压住纸角，一人把另一头接上。支持同屏分屏与局域网联机体验《末班车前》《灯火来信》《折桥同行》，也能通过局域网串门拜访好友的 3D 社团空间一起合拍。"
     },
     {
-      "name": "剧情",
-      "body": "带着一封信出发，折起桥，收齐四季印记，读一读路上的回信。"
+      "name": "四季邮路剧情",
+      "body": "从下沙出发，带着一封信折起十一座桥，收齐春夏秋冬四季印记，在晚饭饭盒上对准红印盖章，读一读沿途寄出的回信。"
+    },
+    {
+      "name": "3D 社团空间与本人合照",
+      "body": "按 J 走进 10.0m × 8.4m 立体社团潮玩空间自由摆放家具与奶娃雕塑，北墙 3 联相框直接展示真实合照，局域网好友串门自动弹出入镜气泡；开启玩家本人 × 3D 奶娃实景合照，叠加暖金滤镜、纪念印章贴纸并装裱入游戏相册。"
     }
   ],
   "travelTitle": "纸上出行",
-  "travelBody": "提灯步行、御剑、跳伞、纸鹤、纸飞机和纸船。借阅证上可选纸猫或纸偶，围巾、提灯和信封跟着你走。",
+  "travelBody": "提灯步行、御剑、跳伞、纸鹤、纸飞机和纸船。借阅证上可选学生阿笺、纸猫、3D 奶娃与六位纸艺同学，围巾、提灯、学士帽和信封跟着你走。",
   "shotTravelAlt": "出行纸签列出步行、御剑、跳伞、纸鹤、纸飞机和纸船",
-  "campusesTitle": "三座校园",
-  "campusesLead": "浙江工商大学是第一所高校模型。后面每一所学校都可以按同样的办法，折成自己的纸页。",
+  "campusesTitle": "6 所高校 · 15 座校园",
+  "campusesLead": "以浙江工商大学三座内置校园为起点，现已汇聚广东工业大学、云南大学、华南理工大学、广东财经大学与西安外国语大学共 6 所高校、15 座可探索纸艺校园。",
   "campuses": [
     {
       "id": "xiasha",
-      "name": "下沙",
-      "body": "主舞台。纸翼门、玻璃金字塔、墨湖、花钟、图书馆，以及四季邮路。目前开放探索、双人和剧情。"
+      "university": "浙江工商大学",
+      "name": "浙工商 · 下沙",
+      "body": "主舞台（内置）。飞翔门（纸翼门）、玻璃金字塔、镜湖、花钟、图书馆与四季邮路。开放单人探索、双人同屏与局域网合作（《末班车前》《灯火来信》《折桥同行》）及四季邮路，并支持 3D 奶娃、社团空间与实景合照。",
+      "image": "./campus-day.png",
+      "imageAlt": "纸猫提灯站在浙江工商大学下沙校区纸翼门前",
+      "imageCaption": "浙江工商大学 · 下沙校区（主舞台）"
     },
     {
       "id": "jiaogong",
-      "name": "教工路",
-      "body": "西区图书馆和博物馆、园林、体育馆，经天桥走向中区，再走到东区。目前开放探索。"
+      "university": "浙江工商大学",
+      "name": "浙工商 · 教工路",
+      "body": "内置校区。西区图书馆和博物馆、江南园林、体育馆，经天桥跨向中区，再一路走到东区教学楼群。开放六种动态天空漫步探索与晚饭回信。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校手账地图与集印路线预览",
+      "imageCaption": "浙江工商大学 · 教工路校区（内置探索）"
     },
     {
       "id": "tonglu",
-      "name": "桐庐 · 杭州商学院",
-      "body": "图书馆、青春广场、可名湖、教学组团、文体场所和书院宿舍。目前开放探索。"
+      "university": "浙江工商大学",
+      "name": "浙工商 · 桐庐",
+      "body": "内置校区（杭州商学院）。图书馆、青春广场、可名湖、教学组团、文体场所和书院宿舍，湖畔栈道还能偶遇昂首巡游的大白鹅。目前开放探索。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校手账地图与集印路线预览",
+      "imageCaption": "浙江工商大学 · 桐庐校区（杭州商学院）"
+    },
+    {
+      "id": "gdut-dxc",
+      "university": "广东工业大学",
+      "name": "广工 · 大学城",
+      "body": "校区包（60 地点 / 14 室内 / 20 纸印）。创新大道、团结湖、「工大魔方」图书馆与板球场，沿折痕展开开阔理工校轴。支持单人探索与进出建筑。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校校园手账与集印预览",
+      "imageCaption": "广东工业大学 · 大学城校区（60 地点 · 20 纸印）"
+    },
+    {
+      "id": "gdut-longdong",
+      "university": "广东工业大学",
+      "name": "广工 · 龙洞",
+      "body": "校区包（69 地点 / 17 室内 / 20 纸印）。芒果校道、圆广、教学大楼门洞，以及洞平湖栈道与湖畔巡视的绿头鸭。支持单人探索与进出室内。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校校园手账与集印预览",
+      "imageCaption": "广东工业大学 · 龙洞校区（69 地点 · 20 纸印）"
+    },
+    {
+      "id": "gdut-jieyang",
+      "university": "广东工业大学",
+      "name": "广工 · 揭阳",
+      "body": "校区包（67 地点 / 19 室内 / 20 纸印）。北门框景、临湖书阶、环形图书馆与亮眼蓝色跑道，展现海滨书院新风貌。支持单人探索。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校校园手账与集印预览",
+      "imageCaption": "广东工业大学 · 揭阳校区（67 地点 · 20 纸印）"
+    },
+    {
+      "id": "gdut-dongfeng",
+      "university": "广东工业大学",
+      "name": "广工 · 东风路",
+      "body": "校区包（63 地点 / 18 室内 / 20 纸印）。七号楼、工业设计展馆与纸风轮、环市东路勒杜鹃花桥，满满老城区设计学院韵味。支持单人探索。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校校园手账与集印预览",
+      "imageCaption": "广东工业大学 · 东风路校区（63 地点 · 20 纸印）"
+    },
+    {
+      "id": "ynu-chenggong",
+      "university": "云南大学",
+      "name": "云大 · 呈贡",
+      "body": "校区包（83 地点 / 22 室内 / 20 纸印）。龙门道、泽湖黑天鹅、云山花田、钟楼与天文台，也是《末班车前》那封书信寄往的远方。支持单人探索。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校校园手账与集印预览",
+      "imageCaption": "云南大学 · 呈贡校区（83 地点 · 20 纸印）"
+    },
+    {
+      "id": "ynu-donglu",
+      "university": "云南大学",
+      "name": "云大 · 东陆",
+      "body": "校区包（71 地点 / 23 室内 / 20 纸印）。九五台阶、会泽院、至公堂、钟楼，以及金色银杏道上抱果穿梭的纸松鼠。支持单人探索。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校校园手账与集印预览",
+      "imageCaption": "云南大学 · 东陆校区（71 地点 · 20 纸印）"
+    },
+    {
+      "id": "scut-gzic",
+      "university": "华南理工大学",
+      "name": "华工 · 广州国际",
+      "body": "多层室内校区包（63 地点 / 20 室内 / 78 层 / 20 纸印）。棕榈中轴、E3 玻璃中庭图书馆、D3 圆窗、D1 屋顶花园、智核与长廊桥，支持楼梯上下楼、校园活动与互动纸艺彩蛋。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校多层校园探索与手账预览",
+      "imageCaption": "华南理工大学 · 广州国际校区（78 层室内 · 互动彩蛋）"
+    },
+    {
+      "id": "scut-dxc",
+      "university": "华南理工大学",
+      "name": "华工 · 大学城",
+      "body": "多层室内校区包（70 地点 / 23 室内 / 95 层 / 20 纸印）。文雅广场喷泉、八层图书馆、音乐厅、仁厚里、琴湖与生活区天桥，支持多层室内穿梭与校园彩蛋寻迹。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校多层校园探索与手账预览",
+      "imageCaption": "华南理工大学 · 大学城校区（95 层室内 · 互动彩蛋）"
+    },
+    {
+      "id": "gdufe-gz",
+      "university": "广东财经大学",
+      "name": "广财 · 广州",
+      "body": "多层室内校区包（50 地点 / 22 室内 / 96 层 / 20 纸印）。南门红墙、钟楼、侨心桥、图书馆与正心广场，支持多层室内楼梯上下探索、海报互动与隐藏纸艺彩蛋。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校多层校园探索与手账预览",
+      "imageCaption": "广东财经大学 · 广州校区（96 层室内 · 互动彩蛋）"
+    },
+    {
+      "id": "gdufe-fs",
+      "university": "广东财经大学",
+      "name": "广财 · 佛山",
+      "body": "多层室内校区包（50 地点 / 21 室内 / 71 层 / 20 纸印）。东门白拱、涟湖双桥、临湖图书馆、同心楼与有为书院，支持多层漫游、校园活动与纸艺彩蛋。",
+      "image": "./journal.png",
+      "imageAlt": "折纸高校多层校园探索与手账预览",
+      "imageCaption": "广东财经大学 · 佛山校区（71 层室内 · 互动彩蛋）"
+    },
+    {
+      "id": "xisu-changan",
+      "university": "西安外国语大学",
+      "name": "西外 · 长安",
+      "body": "全新校区包（62 地点 / 16 室内 / 20 纸印）。校务钟楼、穹顶多语种图书馆、教学连廊、世界之窗地球仪、樱花银杏林道、明德湖与远景终南山，一览长安译林风光。",
+      "image": "./xisu-changan.jpg",
+      "imageAlt": "西安外国语大学长安校区折纸校园全景，展现穹顶多语种图书馆、校务钟楼、教学连廊、世界之窗地球仪、樱花银杏道、明德湖与终南山远景",
+      "imageCaption": "西安外国语大学 · 长安校区（62 地点 · 16 室内 · 20 纸印）"
+    },
+    {
+      "id": "xisu-yanta",
+      "university": "西安外国语大学",
+      "name": "西外 · 雁塔",
+      "body": "全新校区包（48 地点 / 14 室内 / 20 纸印）。1952 老教学楼钟塔、法国梧桐大道、汉学院、雁影荷塘、老礼堂，以及天际线处遥相呼应的大雁塔远景。",
+      "image": "./xisu-yanta.jpg",
+      "imageAlt": "西安外国语大学雁塔校区折纸校园全景，展现 1952 老教学楼钟塔、法国梧桐大道、汉学院、雁影荷塘、老礼堂与大雁塔远景",
+      "imageCaption": "西安外国语大学 · 雁塔校区（48 地点 · 14 室内 · 20 纸印）"
     }
   ],
   "shotJournalAlt": "下沙校区手账地图，标出纸翼门和沿途收集",
@@ -147,5 +311,368 @@
   "contactAction": "发邮件",
   "footerLicense": "PolyForm Noncommercial 1.0.0，附 Claude 限制。不允许商用。",
   "imageError": "这张实机图没有加载出来。可以刷新页面再试一次。",
-  "configError": "官网缺少联系邮箱配置，页面不能启动。"
+  "configError": "官网缺少联系邮箱配置，页面不能启动。",
+  "studio": {
+    "kicker": "3D 奶娃与 DIY 工坊",
+    "title": "在纸上转一圈，再把自己的模型与社团房间装进校园。",
+    "lead": "用鼠标或触屏 360° 观察全部 29 款校园角色、生态动物与社团家具；拖入本地 .glb 或 .vrm 检查面数预算并一键导出 manifest.json；定制奶娃 <div> 表情卡片；在 <div> 平面图与实时 3D 展厅排布社团活动室；还能在本地浏览器直接与 3D 奶娃和社团房间实景合照留念。",
+    "showcaseTitle": "3D 搪胶展示台（全 29 款馆藏）",
+    "showcaseLead": "拖动画布旋转视角，滚轮缩放，随时切换校园光线与角色、生态、3D 社团家具分类。",
+    "categoryAll": "全部 (29)",
+    "categoryCharacter": "角色 (12)",
+    "categoryWildlife": "生态 (6)",
+    "categoryProp": "3D 道具与家具 (11)",
+    "lightingLabel": "舞台光线",
+    "lightingDaylight": "晴日纸面",
+    "lightingSunset": "黄昏暖纸",
+    "lightingEvening": "夜灯墨蓝",
+    "autoRotate": "自动旋转",
+    "resetView": "重置视角",
+    "stageHint": "左键拖动旋转 · 滚轮缩放 · 右键平移",
+    "loadingModel": "正在展开 3D 模型…",
+    "modelLoadError": "当前模型文件暂未加载成功。若属于待合入的新批次模型，将对应 .glb 放入 public/models/ 后点击重试即可查看。",
+    "webglError": "当前浏览器环境无法初始化 WebGL 3D 舞台。你仍然可以使用下方的 DIY manifest.json 生成器、奶娃卡片工坊与社团房间排布器。",
+    "retryLoad": "重新加载",
+    "statsTriangles": "三角面",
+    "statsMeshes": "网格数",
+    "statsHeight": "目标高度",
+    "statsRawSize": "包围盒",
+    "statsSourceBuiltIn": "内置藏品",
+    "statsSourceLocal": "本地 .glb / .vrm",
+    "locomotionLabel": "驱动方式",
+    "locomotionBipedWaddle": "双足摇摆 (BipedWaddle)",
+    "locomotionHumanoidStylized": "通用人形重定向 (HumanoidStylized)",
+    "locomotionQuadrupedCat": "四足纸猫 (QuadrupedCat)",
+    "locomotionFloatingProp": "静物 / 漂浮道具 (FloatingProp)",
+    "useInDiy": "带入下方 DIY 清单",
+    "models": {
+      "naiwa_classic": {
+        "name": "经典奶娃",
+        "body": "折纸高校头号正统搪胶吉祥物。暖金梨形圆润身姿、奶白圆肚皮配鼠尾草绿眼圈，走起路来自带双足轻摇节奏。"
+      },
+      "naiwa_naidan": {
+        "name": "奶蛋",
+        "body": "奶娃家族圆滚滚的考神担当（dot-naiwa-1165）。0.72 米暖金蛋形小身板配奶白肚皮，常戴必过学士帽镇守图书馆。"
+      },
+      "naiwa_youth": {
+        "name": "少年奶娃",
+        "body": "元气好奇的少年期奶娃（dot-naiwa-0135）。大而澄澈的圆眼睛配灵动歪头姿态，最爱在湖畔步道驻足仰望。"
+      },
+      "naiwa_dapper": {
+        "name": "背头奶娃",
+        "body": "梳着精致三七分深棕背头的潇洒奶娃，360° 立体梳纹无接缝。淡定捏出双指剑诀，镇守中心广场与社团展厅。"
+      },
+      "naiwa_naishu": {
+        "name": "奶鼠",
+        "body": "同属「奶伴」组合的大圆耳长尾萌鼠（dot-naiwa-1376）。常在教学楼小花园里开心挥手打招呼，调皮又治愈。"
+      },
+      "naiwa_naidou": {
+        "name": "奶豆",
+        "body": "矮圆豆形小可爱（dot-naiwa-1167）。两只短小圆脚配绿色圆眼，在草坪上圆滚滚地蹦跳打卡。"
+      },
+      "naiwa_naifen": {
+        "name": "奶粉",
+        "body": "社区经典粉色限定款奶娃家族成员。温柔粉嫩梨形身姿配浅粉圆肚皮，侧目摸肚依然气场十足。"
+      },
+      "cat_orange": {
+        "name": "橘糖纸猫",
+        "body": "下沙纸翼门常客。暖橘折面配色，提灯走夜路时最容易被认出来。"
+      },
+      "cat_teal": {
+        "name": "青瓷纸猫",
+        "body": "常在墨湖与图书馆连廊出没。低饱和青瓷纸色，适合安静散步与集印。"
+      },
+      "cat_snow": {
+        "name": "霜雪纸猫",
+        "body": "冬日邮路主题纸猫。素白微灰的宣纸质感，在夜灯模式下格外醒目。"
+      },
+      "cat_inkwell": {
+        "name": "墨砚纸猫",
+        "body": "深墨蓝折纸配色，像是从旧手账页角跳出来的夜间向导。"
+      },
+      "matcha_cat": {
+        "name": "抹茶小猫",
+        "body": "系着奶白蝴蝶结领巾的 12 骨绑骨抹茶色小猫，步伐轻巧，最爱窝在社团茶歇室地毯边。"
+      },
+      "wildlife_mallard": {
+        "name": "墨湖绿头鸭",
+        "body": "水岸与荷塘边的校园生态伙伴，摇摇摆摆巡视湖畔步道。"
+      },
+      "wildlife_koi": {
+        "name": "朱砂锦鲤",
+        "body": "游弋于水景与折叠石桥之间的立体纸锦鲤，自带好运寓意。"
+      },
+      "wildlife_black_swan": {
+        "name": "镜湖黑天鹅",
+        "body": "镜湖与明德湖水面的优雅常驻居民，墨羽红喙，沿着荷岸慢速巡游。"
+      },
+      "wildlife_white_goose": {
+        "name": "桐庐大白鹅",
+        "body": "可名湖畔昂首阔步的立体大白鹅，气场十足地巡视亲水栈道。"
+      },
+      "wildlife_squirrel": {
+        "name": "东陆银杏松鼠",
+        "body": "抱果穿梭在银杏林枝头与石阶之间的蓬尾小松鼠，见人靠近便机警驻足。"
+      },
+      "wildlife_pigeon": {
+        "name": "广场白鸽",
+        "body": "成群停驻在青春广场与钟楼檐角的立体白鸽，脚步靠近时会扑翼起落。"
+      },
+      "prop_mortarboard": {
+        "name": "必过学士帽",
+        "body": "缀有金穗流苏的正统必过学士帽（dot-naiwa-1545），既可作为头顶穿戴挂件护佑逢考必过，也能摆上社团书案。"
+      },
+      "prop_check_sign": {
+        "name": "打卡路牌",
+        "body": "标注地标与集印方向的校园导视立牌，帮助新同学认路打卡。"
+      },
+      "prop_naiwa_martial": {
+        "name": "功夫奶娃雕像",
+        "body": "还原奶娃「上拳下掌」招牌马步架势（dot-naiwa-0204）的正统搪胶雕塑，镇守社团展台气势拉满。"
+      },
+      "prop_naiwa_panic": {
+        "name": "抱头震惊奶娃雕像",
+        "body": "三七分黑发配双手抱头张嘴破防瞬间的立体潮玩雕像，生动定格期末周与食堂售罄时的灵魂暴击。"
+      },
+      "prop_naiwa_sword_seal": {
+        "name": "背头剑指奶娃雕像",
+        "body": "梳着立体三七分背头、左指朝天右指朝地结出双指剑诀的奶娃镇馆雕像，自带宗师气场。"
+      },
+      "prop_campus_bench": {
+        "name": "林荫长椅",
+        "body": "木纹与折纸线条结合的校园休憩长椅，放进林荫道或社团窗边都能立刻成景。"
+      },
+      "prop_club_sofa": {
+        "name": "拼色双人沙发",
+        "body": "暖陶橘与米白布艺拼接的圆润双人沙发，为社团活动室提供柔软落座角。"
+      },
+      "prop_club_bookshelf": {
+        "name": "原木藏书架",
+        "body": "摆满社团刊物、手账画册与潮玩小摆件的橡木多层书架，稳重又温暖。"
+      },
+      "prop_retro_coffee_table": {
+        "name": "胡桃木拿铁咖啡桌",
+        "body": "圆润胡桃木小圆桌，桌面自带拉花拿铁与摊开的社团笔记，茶歇氛围即刻就位。"
+      },
+      "prop_sakura_lantern": {
+        "name": "樱花铁艺路灯",
+        "body": "缠绕粉白樱花枝条的复古铁艺暖光立灯，无论摆在校园步道还是室内展厅都自带柔光。"
+      },
+      "prop_potted_plant": {
+        "name": "陶盆山茶绿植",
+        "body": "粗陶花盆搭配舒展常绿叶片的室内盆栽，适合点缀落地窗边与书架转角。"
+      }
+    },
+    "diyTitle": "本地 .glb / .vrm 检视与一键 DIY manifest.json",
+    "diyLead": "把你导出的 .glb 或 .vrm 角色/摆件拖进来立刻在上方舞台预览，自动核对 OpenCampus 三角面预算（拖入 .vrm 自动切换 HumanoidStylized 步态），并下载兼容 Unity DiyValidator 的 manifest.json。",
+    "dropTitle": "拖入本地 .glb 或 .vrm 文件，或点击浏览",
+    "dropHint": "所有文件均在本地浏览器校验 glTF 2.0 / VRM 二进制魔数 (0x46546C67) 与渲染，不会上传到任何服务器。",
+    "dropAction": "选择本地 .glb / .vrm",
+    "dropInvalidFile": "文件校验失败：缺少有效的 glTF 2.0 / VRM 二进制魔数 (0x46546C67)。请确认文件格式为二进制 .glb 或 .vrm 后重试。",
+    "dropParseError": "模型解析失败：该 .glb / .vrm 可能包含损坏的网格或暂不支持的扩展，请重新导出后再试。",
+    "dropLoadedPrefix": "正在预览本地文件：",
+    "dropReturnBuiltIn": "切回内置藏品",
+    "budgetTitle": "OpenCampus 三角面预算核验",
+    "budgetHint": "角色头像 ≤ 60,000 · 校园道具 ≤ 30,000 · 穿搭配饰 ≤ 20,000",
+    "budgetPass": "预算通过",
+    "budgetOver": "超出预算，建议先减面再导入",
+    "budgetWaiting": "加载内置藏品或拖入本地 .glb / .vrm 后，这里会实时显示三角面占用比例。",
+    "fieldKind": "资产类型 (kind)",
+    "kindAvatar": "角色头像 (avatar · ≤ 60,000 面)",
+    "kindProp": "校园道具 (prop · ≤ 30,000 面)",
+    "kindAccessory": "穿搭配饰 (accessory · ≤ 20,000 面)",
+    "fieldSlug": "目录标识 (slug)",
+    "fieldSlugPlaceholder": "例如：my-naiwa-vinyl",
+    "slugValid": "slug 合法，可直接作为 DIY 文件夹名并通过 Unity DiyValidator。",
+    "slugErrorEmpty": "请填写 slug 标识。",
+    "slugErrorShort": "slug 至少需要 2 个字符。",
+    "slugErrorLong": "slug 长度不能超过 48 个字符。",
+    "slugErrorChars": "仅支持小写英文字母、数字、连字符 - 与下划线 _，且必须以字母或数字开头。",
+    "fieldDisplayName": "显示名称 (displayName)",
+    "fieldSubtitle": "简短副标题 (subtitle)",
+    "fieldHeight": "目标高度（米 · targetHeightMeters）",
+    "fieldLocomotion": "动画驱动 (locomotion)",
+    "fieldSlot": "穿戴挂点 (slot)",
+    "slotNone": "无挂点 (None)",
+    "slotHead": "头顶 (Head)",
+    "slotNeck": "围巾 / 颈部 (Neck)",
+    "slotBack": "背部 (Back)",
+    "slotHand": "手持 (Hand)",
+    "manifestPreviewTitle": "manifest.json 实时清单",
+    "downloadManifest": "下载 manifest.json",
+    "copyManifest": "复制 JSON",
+    "copiedNotice": "已复制到剪贴板。",
+    "copyFailedNotice": "剪贴板权限受限，请直接从下方代码区全选复制。",
+    "diyFolderNote": "将下载的 manifest.json 与重命名为 model.glb（或 .vrm 角色重命名为 model.vrm）的模型放入同一个以 slug 命名的文件夹，即可直接交给 OpenCampus DIY 加载器。",
+    "defaultDiyDisplayName": "自制纸偶",
+    "defaultDiySubtitle": "为折纸高校制作的 3D 搪胶模型",
+    "memeTitle": "奶娃自定义 <div> 表情卡片工坊",
+    "memeLead": "挑选 6 款经典奶娃表情预设，实时改写主副文案、切换贴纸与纸面主题，一键复制零依赖的内联 <div> HTML 片段。",
+    "presetsLabel": "6 款经典奶娃预设",
+    "captionLabel": "主台词",
+    "subtitleLabel": "补充小字",
+    "stickersLabel": "贴纸标签（可多选）",
+    "themesLabel": "纸面主题",
+    "previewLabel": "实时 <div> 卡片预览",
+    "copyHtmlAction": "复制 <div> HTML",
+    "toggleCodeShow": "查看 HTML 片段",
+    "toggleCodeHide": "收起 HTML 片段",
+    "themeFoldbook": "暖纸折页",
+    "themeInk": "夜墨蓝印",
+    "themeCrimson": "朱砂校印",
+    "themeMatcha": "青瓷林荫",
+    "stickers": {
+      "paper_seal": "折纸校印",
+      "campus_pass": "校园借阅证",
+      "vinyl_stamp": "搪胶限定",
+      "study_star": "早八全勤"
+    },
+    "presets": {
+      "side_glance": {
+        "name": "经典侧目摸肚",
+        "badge": "暗中观察",
+        "caption": "就你刚才说早八不去了？",
+        "subtitle": "经典奶娃摸着圆肚皮在纸翼门拐角默默记录。"
+      },
+      "belly_laugh": {
+        "name": "仰头捧腹大笑",
+        "badge": "笑出折痕",
+        "caption": "哈哈哈哈这张纸都要笑皱了！",
+        "subtitle": "奶娃捧着奶白圆肚仰头大笑，今日快乐已盖章归档。"
+      },
+      "martial_stance": {
+        "name": "奶娃上拳下掌",
+        "badge": "奶娃功夫",
+        "caption": "早八人，上拳下掌迎战满课！",
+        "subtitle": "扎稳马步气沉丹田，今天所有实验课稳稳拿捏。"
+      },
+      "head_clutch_shock": {
+        "name": "抱头震惊破防",
+        "badge": "灵魂破防",
+        "caption": "什么？！今天截止的是整篇报告？！",
+        "subtitle": "三七分发型都抱乱了，赶紧冲去图书馆抢座。"
+      },
+      "youth_head_tilt": {
+        "name": "少年奶娃歪头杀",
+        "badge": "歪头督学",
+        "caption": "盯——今天这章看完了吗？",
+        "subtitle": "少年奶娃在墨湖长椅边歪着脑袋好奇仰望。"
+      },
+      "sword_seal": {
+        "name": "背头双指剑诀",
+        "badge": "剑诀必过",
+        "caption": "剑指一立，期末全科稳过！",
+        "subtitle": "背头奶娃双指结印加持，代码零报错、考卷全会做。"
+      }
+    },
+    "club": {
+      "title": "3D 社团活动室 <div> 平面排布器",
+      "lead": "在 10.0m × 8.4m 橡木地板社团空间平面图上点击家具芯片添置物件，拖拽 <div> 家具块自由调整位置，支持 +45° 旋转与 0.7x–1.8x 缩放，一键下载可直接放入 <OrigamiCampus>/Player/ClubStudio/ 的 studio_layout.json。",
+      "presetsLabel": "房间一键预设",
+      "presetGallery": "奶娃潮玩展厅",
+      "presetTeahouse": "温暖社团茶歇室",
+      "presetCustomBadge": "自由装修",
+      "clearRoom": "清空房间",
+      "paletteLabel": "点击家具芯片添置入室",
+      "roomDimensionsBadge": "10.0m × 8.4m 橡木社团室",
+      "roomBoundsHint": "可布置范围 X: -4.3..+4.3m · Z: -3.6..+3.6m（拖拽家具块或用方向键微调）",
+      "zoneNorthStage": "北侧潮玩展示台 (+Z)",
+      "zoneCenterRug": "中央编织地毯",
+      "zoneSouthWindow": "南侧全景落地窗 (-Z)",
+      "zoneWestWindow": "西侧采光落地窗 (-X)",
+      "zoneEastDoor": "门廊 (+X)",
+      "emptyRoomTitle": "社团活动室已清空",
+      "emptyRoomHint": "点击上方家具芯片摆入房间，或一键切换「奶娃潮玩展厅」「温暖社团茶歇室」预设。",
+      "countLabel": "已布置物件",
+      "inspectorTitle": "选中物件调节",
+      "inspectorEmpty": "点击平面图中的任意 <div> 家具块，或从上方芯片添加新家具后即可调节坐标、朝向与缩放。",
+      "fieldPosX": "横向 X 坐标 (m)",
+      "fieldPosZ": "纵向 Z 坐标 (m)",
+      "fieldRotation": "朝向角度 (yawDegrees)",
+      "fieldScale": "缩放倍率 (0.7x – 1.8x)",
+      "rotatePlus45": "旋转 +45°",
+      "previewIn3d": "在上方 3D 展台预览",
+      "removeItem": "移除物件",
+      "downloadLayout": "下载 studio_layout.json",
+      "copyLayout": "复制布局 JSON",
+      "toggleJsonShow": "查看 studio_layout.json",
+      "toggleJsonHide": "收起 studio_layout.json",
+      "installPathNote": "将导出的 studio_layout.json 放入 <OrigamiCampus>/Player/ClubStudio/ 目录，在游戏内按 J 键进入 3D 社团空间即可直接加载你的房间布置。",
+      "limitReachedNotice": "室内摆件已达 24 件上限，请先移除部分物件再继续添置。",
+      "dioramaTitle": "实时 3D 社团展厅预览",
+      "dioramaHint": "左键拖拽旋转视角 · 滚轮缩放 · 右键平移 · 平面图修改实时同步至 3D 展厅",
+      "dioramaResetView": "重置 3D 视角",
+      "dioramaLoading": "正在加载 3D 家具模型...",
+      "dioramaError": "当前浏览器暂无法开启 3D 展厅预览，仍可使用 <div> 平面图完成布置与导入导出。",
+      "importLayout": "导入 studio_layout.json",
+      "importSuccess": "已导入 {count} 件社团布置，并实时同步至 3D 展厅。",
+      "importSkippedSuffix": "（已跳过 {skipped} 条自定义或暂不支持的条目）",
+      "importErrorInvalidJson": "导入失败：文件不是有效的 JSON 格式。",
+      "importErrorInvalidSchema": "导入失败：需要 schemaVersion 为 1 且包含 items 数组的 studio_layout.json。",
+      "importErrorEmpty": "导入失败：文件中未找到可加载的社团家具条目。",
+      "furniture": {
+        "prop.club_sofa": "双人沙发",
+        "prop.club_bookshelf": "原木书架",
+        "prop.retro_coffee_table": "拿铁咖啡桌",
+        "prop.potted_plant": "山茶绿植",
+        "prop.sakura_lantern": "樱花路灯",
+        "prop.naiwa_martial": "功夫奶娃雕像",
+        "prop.naiwa_sword_seal": "背头剑指奶娃雕像",
+        "prop.naiwa_panic": "抱头震惊奶娃雕像",
+        "prop.campus_bench": "校园木长椅",
+        "prop.orange_cat_figure": "橘邮大公仔"
+      }
+    },
+    "cophoto": {
+      "title": "玩家本人 × 3D 奶娃实景合照工坊",
+      "lead": "开启本地摄像头实拍或上传本人照片，直接在浏览器本地与上方 3D 展台中的任意奶娃/角色，或你刚布置好的 3D 社团活动室同框合影，一键下载 1600×1020 高清纪念明信片 PNG。",
+      "layoutLabel": "合照模板",
+      "layoutArCutout": "实景透明叠拍",
+      "layoutTwinPolaroid": "折页双框拍立得",
+      "layoutClubPostcard": "社团明信片留念",
+      "sourceLabel": "人像来源与 3D 视角",
+      "startWebcam": "开启摄像头实拍",
+      "stopWebcam": "关闭摄像头",
+      "uploadPhoto": "上传本人照片",
+      "clearPhoto": "清除照片",
+      "sync3dView": "同步最新 3D 视角",
+      "mirrorSelfie": "左右镜像",
+      "positionSectionLabel": "3D 奶娃前景站位（也可在画布内直接拖拽）",
+      "sliderPosX": "左右位置 (X)",
+      "sliderPosY": "上下位置 (Y)",
+      "sliderScale": "模型缩放",
+      "captionLabel": "合影纪念标题",
+      "captionPlaceholder": "写一句今天的校园合影留念…",
+      "defaultCaption": "和 3D 奶娃在折纸高校同框留念",
+      "themeLabel": "折页画框主题",
+      "themeFoldbook": "宣纸米白",
+      "themeInk": "靛蓝夜色",
+      "themeCrimson": "朱砂印章",
+      "themeMatcha": "抹茶书签",
+      "privacyBadge": "100% 浏览器本地合成，不上传服务器",
+      "downloadPng": "下载合照 PNG (1600×1020)",
+      "exportReadyNotice": "已导出 1600×1020 高清合照 PNG。",
+      "exportErrorNotice": "导出 PNG 失败，请重试。",
+      "synced3dNotice": "已同步当前 3D 展台与社团空间最新视角。",
+      "sync3dUnavailableNotice": "3D 舞台尚未就绪，待上方模型加载完成后即可同步。",
+      "webcamActiveNotice": "摄像头实拍中（仅在本地浏览器画面合成）。",
+      "webcamStoppedNotice": "摄像头已安全关闭并释放权限。",
+      "cameraDeniedError": "未获得摄像头权限：请在浏览器地址栏允许访问，或改用「上传本人照片」。",
+      "cameraUnavailableError": "当前浏览器或设备未检测到可用摄像头，请点击「上传本人照片」。",
+      "photoLoadedPrefix": "已载入本地照片：",
+      "photoInvalidError": "无法读取该图片，请选择 PNG、JPG 或 WebP 格式（不超过 20 MB）。",
+      "photoClearedNotice": "已清除当前人像，恢复工坊留白底板。",
+      "stageAriaLabel": "玩家本人与 3D 奶娃实景合照画布",
+      "dragHintAr": "提示：实景透明叠拍模式下可在画布内直接拖动 3D 奶娃；旋转上方 3D 展台后点「同步最新 3D 视角」即可更换合影角度。",
+      "frameBadge": "折纸高校 · 实景合照",
+      "sealStamp": "折纸留念",
+      "placeholderTitle": "开启摄像头实拍，或上传你的校园照片",
+      "placeholderHint": "100% 浏览器本地合成 · 支持全部 29 款 3D 模型与社团房间",
+      "windowPlayerLabel": "玩家实景",
+      "postcardSelfieTag": "今日打卡",
+      "modelWaitingHint": "正在同步上方 3D 展台模型…",
+      "clubWaitingHint": "正在同步 3D 社团活动室展厅…",
+      "activeModelPrefix": "当前同框 3D 模型："
+    }
+  }
 }

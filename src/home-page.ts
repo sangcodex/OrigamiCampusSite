@@ -15,18 +15,22 @@ export function renderHome(main: HTMLElement, copy: SiteCopy, config: SiteConfig
   const online = el("a", "action");
   online.href = "./online.html";
   online.textContent = copy.heroOnline;
+  const studio = el("a", "action secondary");
+  studio.href = "./studio.html";
+  studio.textContent = copy.heroStudio;
   const action = el("a", "action secondary");
   action.href = "./download.html";
   action.textContent = copy.heroAction;
-  actions.append(online, action);
+  actions.append(online, studio, action);
   const note = el("p", "note");
   note.textContent = copy.heroNote;
   const extras = el("p", "text-links");
-  for (const item of [
+  const extraLinks: readonly (readonly [string, string])[] = [
     ["./play.html", copy.homePlay],
     ["./join.html", copy.homeJoin],
     ["./contact.html", copy.homeContact],
-  ] as const) {
+  ];
+  for (const item of extraLinks) {
     const link = el("a");
     link.href = item[0];
     link.textContent = item[1];
@@ -39,6 +43,46 @@ export function renderHome(main: HTMLElement, copy: SiteCopy, config: SiteConfig
   hero.append(
     heroCopy,
     shot("./campus-day.png", copy.shotDayAlt, copy.shotDayCaption, copy.imageError),
+  );
+
+  const showcase = el("section", "block showcase-block");
+  const showcaseKicker = el("p", "kicker");
+  showcaseKicker.textContent = copy.homeShowcase.kicker;
+  const showcaseTitle = el("h2");
+  showcaseTitle.textContent = copy.homeShowcase.title;
+  const showcaseLead = el("p", "lead");
+  showcaseLead.textContent = copy.homeShowcase.lead;
+  const showcaseActions = el("div", "actions");
+  const showcaseStudioCta = el("a", "action");
+  showcaseStudioCta.href = "./studio.html";
+  showcaseStudioCta.textContent = copy.homeShowcase.studioCta;
+  const showcaseCampusesCta = el("a", "action secondary");
+  showcaseCampusesCta.href = "./play.html#campuses";
+  showcaseCampusesCta.textContent = copy.homeShowcase.campusesCta;
+  showcaseActions.append(showcaseStudioCta, showcaseCampusesCta);
+
+  const showcaseShots = el("div", "showcase-shots");
+  for (const item of copy.homeShowcase.shots) {
+    showcaseShots.append(shot(item.src, item.alt, item.caption, copy.imageError));
+  }
+
+  const highlightGrid = el("ul", "highlight-grid");
+  for (const item of copy.homeShowcase.highlights) {
+    const card = el("li", "highlight-card");
+    const name = el("h3");
+    name.textContent = item.name;
+    const text = el("p");
+    text.textContent = item.body;
+    card.append(name, text);
+    highlightGrid.append(card);
+  }
+  showcase.append(
+    showcaseKicker,
+    showcaseTitle,
+    showcaseLead,
+    showcaseActions,
+    showcaseShots,
+    highlightGrid,
   );
 
   const spirit = el("section", "block");
@@ -79,5 +123,5 @@ export function renderHome(main: HTMLElement, copy: SiteCopy, config: SiteConfig
   sponsorAction.textContent = `${copy.sponsorAction} · ${config.contactEmail}`;
   sponsor.append(sponsorTitle, sponsorLead, sponsorBody, sponsorAction);
 
-  main.append(hero, spirit, promo, sponsor);
+  main.append(hero, showcase, spirit, promo, sponsor);
 }

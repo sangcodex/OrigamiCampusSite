@@ -97,6 +97,15 @@ export default defineConfig(({ command, mode }) => {
           download: resolve(process.cwd(), "download.html"),
           join: resolve(process.cwd(), "join.html"),
           contact: resolve(process.cwd(), "contact.html"),
+          studio: resolve(process.cwd(), "studio.html"),
+        },
+        output: {
+          manualChunks: (id) => {
+            if (id.includes("node_modules/three/")) {
+              return "three-vendor";
+            }
+            return undefined;
+          },
         },
       },
     },

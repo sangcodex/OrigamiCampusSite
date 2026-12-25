@@ -9,10 +9,13 @@ import { documentTitleFor, isPageId, type PageId } from "./pages";
 import { renderPlay } from "./play-page";
 import { loadReleases } from "./releases";
 import { renderFailure, renderShell } from "./shell";
+import type { StudioUiState } from "./studio-page";
 import { applyTheme, readTheme, type Theme } from "./theme";
 import "./site.css";
 
 const LOCALE_KEY = "origami-campus-locale";
+
+type StudioModule = typeof import("./studio-page");
 
 function readLocale(): Locale {
   const stored = window.localStorage.getItem(LOCALE_KEY);
@@ -27,7 +30,7 @@ function readPage(): PageId {
   return page;
 }
 
-function mount(): void {
+async function mount(): Promise<void> {
   const root = document.querySelector("#app");
   if (!(root instanceof HTMLElement)) {
     throw new Error("missing #app");
@@ -51,6 +54,15 @@ function mount(): void {
     throw new Error("campus copy is empty");
   }
 
+  const initialTheme = readTheme();
+  let studioModule: StudioModule | null = null;
+  let studioState: StudioUiState | null = null;
+
+  if (page === "studio") {
+    studioModule = await import("./studio-page");
+    studioState = studioModule.createInitialStudioState(initialTheme);
+  }
+
   const state: {
     locale: Locale;
     theme: Theme;
@@ -58,14 +70,26 @@ function mount(): void {
     download: DownloadView;
   } = {
     locale: readLocale(),
-    theme: readTheme(),
+    theme: initialTheme,
     campusId: firstCampus.id,
     download: { status: "loading" },
   };
 
+  let activeCleanup: (() => void) | null = null;
+
+  const cleanupActivePage = (): void => {
+    if (activeCleanup !== null) {
+      activeCleanup();
+      activeCleanup = null;
+    }
+  };
+
+  window.addEventListener("pagehide", cleanupActivePage);
+
   applyTheme(state.theme);
 
   const draw = (): void => {
+    cleanupActivePage();
     const copy = copyFor(state.locale);
     document.title = documentTitleFor(page, copy);
     const campusExists = copy.campuses.some((campus) => campus.id === state.campusId);
@@ -104,6 +128,11 @@ function mount(): void {
       case "online":
         renderOnline(main, copy, config);
         break;
+      case "studio":
+        if (studioModule !== null && studioState !== null) {
+          activeCleanup = studioModule.renderStudio(main, copy, studioState);
+        }
+        break;
       case "download":
         renderDownload(main, copy, state.download, () => {
           void refreshReleases();
@@ -139,4 +168,4 @@ function mount(): void {
   }
 }
 
-mount();
+void mount();

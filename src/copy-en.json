@@ -5,6 +5,7 @@
   "navHome": "Home",
   "navPlay": "Play",
   "navOnline": "Play online",
+  "navStudio": "3D Studio",
   "navDownload": "Download",
   "navJoin": "Join",
   "navContact": "Contact",
@@ -19,16 +20,54 @@
   "heroBody": "Origami Campus wants every university in this book. Come back and help keep this shared home. Sponsorship, support, and collaboration are welcome. Your support means a great deal. Development is hard, and model tokens are expensive.",
   "heroAction": "Download the game",
   "heroOnline": "Play online",
+  "heroStudio": "Open 3D Naiwa & Co-Photo Studio",
   "heroNote": "Different builds will be uploaded over time. Source and prompts are also being prepared.",
-  "homePlay": "See play and the three campuses",
+  "homePlay": "See play and all 15 campuses",
   "homeJoin": "Build a new school together",
   "homeContact": "Feedback and contact",
   "shotDayAlt": "A paper cat with a lantern stands before the paper wing gate on Xiasha campus",
   "shotDayCaption": "Xiasha campus · Paper wing gate",
   "shotNightAlt": "Xiasha paper wing gate at night, with the paper cat holding a lantern",
+  "homeShowcase": {
+    "kicker": "3D Studio & Campus Expansion",
+    "title": "Latest 3D Studio & XISU Campuses",
+    "lead": "Now expanded to 6 universities across 15 campuses, featuring the 3D Club Studio, LAN room visits, real-person × 3D Naiwa co-photo keepsakes, six dynamic skies, and multi-floor interior exploration.",
+    "studioCta": "Open 3D Naiwa & Co-Photo Studio",
+    "campusesCta": "Explore all 15 campuses",
+    "shots": [
+      {
+        "src": "./club-studio-3d.png",
+        "alt": "In-game 3D Club Studio showing three framed real co-photos on the north wall, lounge furniture, and LAN visiting Naiwa avatars posing together with speech bubbles",
+        "caption": "3D Club Studio · 3-frame north photo wall, LAN room visits & photo-op speech bubbles"
+      },
+      {
+        "src": "./cophoto-showcase.png",
+        "alt": "Real-person and 3D Naiwa campus co-photo export featuring a warm golden filter, framed player portrait inset, and commemorative red check-in stamp",
+        "caption": "Real-Person × 3D Naiwa Co-Photo · Warm golden filter, commemorative stamp & in-game album framing"
+      }
+    ],
+    "highlights": [
+      {
+        "name": "6 Universities · 15 Campuses",
+        "body": "Includes Zhejiang Gongshang University (3), GDUT (4), Yunnan University (2), SCUT (GZIC & University Town), GDUFE (Guangzhou & Foshan), plus the newly added Xi'an International Studies University Chang'an and Yanta campuses."
+      },
+      {
+        "name": "6 Dynamic Skies & First-Person Look",
+        "body": "Press N while exploring to cycle Day, Sunset, Blue Hour, Night, Aurora, and Dawn skies; press C to step into first-person view on foot or look around freely while riding."
+      },
+      {
+        "name": "6 Paper Classmates & 20 Campus Easter Eggs",
+        "body": "Adds six papercraft classmates (Lion, Stargazer Deer, Lotus, Postman Fox, Shutter Panda, Pilot), plus 20 interactive papercraft easter eggs and walkable multi-floor stairs across SCUT and GDUFE."
+      },
+      {
+        "name": "3D Naiwa Studio, Club Room & Co-Photo",
+        "body": "Orbit all 29 3D characters, wildlife, and club furniture pieces in the web studio, export DIY manifest.json and studio_layout.json, host LAN visits in your 3D Club Studio, and frame real-person co-photos in-game."
+      }
+    ]
+  },
   "spiritTitle": "Bring every university in",
   "spiritLead": "We want every university folded into this pop-up book. Come back, and help keep a shared home for everyone who studied there.",
-  "spiritBody": "Zhejiang Gongshang University is the first model. After that, students, clubs, and developers can add each school's campuses, stories, and memories together.",
+  "spiritBody": "Zhejiang Gongshang University is the first model, and 6 universities across 15 campuses are already folded into the book. Students, clubs, and developers can keep adding each school's campuses, stories, and memories together.",
   "sponsorTitle": "Sponsorship, support, and collaboration are welcome",
   "sponsorLead": "Your sponsorship means a great deal to us. Development is hard, and model tokens are expensive. Support lets us keep adding more universities and keep the game alive.",
   "sponsorBody": "Individuals, universities, and game studios are welcome to sponsor, support, or collaborate. An email is enough to start.",
@@ -56,8 +95,8 @@
   "playTitle": "Play and campuses",
   "onlineTitle": "Play online",
   "onlineFrameTitle": "Origami Campus · Web demo",
-  "onlineLead": "The web build of Origami Campus is now playable online. Pick a paper cat or figure, enter a player ID, and step into the pop-up book of Zhejiang Gongshang University.",
-  "onlineNote": "The web build lets you explore Xiasha, Jiaogong Road, and Tonglu; the story starts at Xiasha. The first load is about 174 MiB and needs WebGL 2 and WebAssembly. A desktop browser is recommended; on touch screens, play in landscape. Use the installed build for local-network duo play. Progress stays in this browser.",
+  "onlineLead": "Try the browser web demo of Zhejiang Gongshang University's 3 built-in campuses right here, or jump into the 3D Studio to orbit all 29 models, plan a club room, and snap a local co-photo.",
+  "onlineNote": "The static WebGL demo explores Zhejiang Gongshang University's 3 built-in campuses (Xiasha, Jiaogong Road, and Tonglu), with the story starting at Xiasha. The first load is about 174 MiB and needs WebGL 2 and WebAssembly on a desktop browser (play in landscape on touch screens); saves stay in local browser storage. For all 6 universities and 15 campuses (including XISU Chang'an & Yanta, GDUFE Guangzhou & Foshan, SCUT GZIC & University Town, GDUT's 4 campuses, and YNU's 2 campuses) plus full 3D Naiwa avatars, 3D Club Studio, LAN co-op/visiting, and in-game Co-Photo, use the Unity desktop build.",
   "onlineLoading": "Opening the web demo. The first load is about 174 MiB, so give it a moment.",
   "onlineError": "The web demo did not load. Check the connection and try again, or open it in a new window.",
   "onlineRetry": "Try again",
@@ -65,45 +104,170 @@
   "documentHome": "Origami Campus · Official site",
   "documentPlay": "Origami Campus · Play and campuses",
   "documentOnline": "Origami Campus · Play online",
+  "documentStudio": "Origami Campus · 3D Naiwa & DIY Studio",
   "documentDownload": "Origami Campus · Download",
   "documentJoin": "Origami Campus · Join",
   "documentContact": "Origami Campus · Feedback and contact",
-  "modesTitle": "Three ways across the same sheet",
-  "modesLead": "Once the campus is folded small, walking, bridge-folding, boating, and flying still happen on that sheet.",
+  "modesTitle": "Four ways across the same sheet",
+  "modesLead": "Once the campus is folded small, walking under shifting skies, folding bridges, co-op visits, and posing with 3D Naiwa in your club room all happen on that sheet.",
   "modes": [
     {
-      "name": "Explore",
-      "body": "Pick a clear day, or let the hour and weather fall at random. Walk with a lantern, enter buildings, collect paper seals, and review the route in the journal."
+      "name": "Explore · 6 Skies & First-Person",
+      "body": "Pick a paper cat, student, or one of six new papercraft classmates. Press N to cycle six dynamic skies (Day, Sunset, Blue Hour, Night, Aurora, Dawn), press C for first-person free-look, climb multi-floor interiors, collect paper seals and 20 easter eggs, and review every stop in the journal."
     },
     {
-      "name": "Duo · local network",
-      "body": "One player holds a paper corner while the other joins the far edge. In the duo story, one carries fire and the other carries water."
+      "name": "Duo · Split-Screen & LAN",
+      "body": "One player holds a paper corner while the other joins the far edge across Before the Last Bus, Lantern Letters, and Bridge Together—or visit a friend's 3D Club Studio over LAN to pose together."
     },
     {
-      "name": "Story",
-      "body": "Leave with a letter, fold the bridges, collect the seasonal seals, and read the reply at the end of the route."
+      "name": "Four-Season Mail Route Story",
+      "body": "Leave Xiasha with a letter, fold eleven bridges across the lake, collect all four seasonal seals, stamp your evening lunchbox, and read the replies waiting along the route."
+    },
+    {
+      "name": "3D Club Studio & Real-Person Co-Photo",
+      "body": "Press J to enter your 10.0m × 8.4m 3D Club Studio, display real co-photos in the 3-frame north gallery wall, host LAN visitors with photo-op speech bubbles, and capture real-person × 3D Naiwa snapshots with warm golden filters, commemorative stamps, and in-game album framing."
     }
   ],
   "travelTitle": "Paper travel",
-  "travelBody": "Walk with a lantern, ride a paper sword, glide under a paper canopy, fly on a paper crane, sit in a paper plane, or row a paper boat. A library card holds a paper cat or a paper figure, with a scarf, lantern, and letter bag.",
+  "travelBody": "Walk with a lantern, ride a paper sword, glide under a paper canopy, fly on a paper crane, sit in a paper plane, or row a paper boat. Your library card lets you pick Ajian, paper cats, 3D Naiwa, or six papercraft classmates, with scarf, lantern, mortarboard, and letter bag.",
   "shotTravelAlt": "Travel slips list walking, sword-riding, canopy glide, paper crane, paper plane, and paper boat",
-  "campusesTitle": "Three campuses",
-  "campusesLead": "Zhejiang Gongshang University is the first university model. Other schools can fold their own campuses into the same game.",
+  "campusesTitle": "6 Universities · 15 Campuses",
+  "campusesLead": "Starting with Zhejiang Gongshang University's three built-in campuses, Origami Campus now spans 6 universities and 15 playable papercraft campuses across China—with room ready for more schools worldwide.",
   "campuses": [
     {
       "id": "xiasha",
-      "name": "Xiasha",
-      "body": "The main stage: the paper wing gate, glass pyramid, ink lake, flower clock, library, and the seasonal mail route. Explore, duo, and story are open."
+      "university": "Zhejiang Gongshang University",
+      "name": "ZJSU · Xiasha",
+      "body": "Main built-in stage: Winged Gate, glass pyramid, Mirror Lake, flower clock, library, and the four-season mail route. Open for solo exploration, split-screen & LAN co-op (Before the Last Bus, Lantern Letters, Bridge Together), four-season story, plus 3D Naiwa, Club Studio, and Co-Photo.",
+      "image": "./campus-day.png",
+      "imageAlt": "A paper cat with a lantern stands before the paper wing gate on ZJSU Xiasha campus",
+      "imageCaption": "Zhejiang Gongshang University · Xiasha (Main stage)"
     },
     {
       "id": "jiaogong",
-      "name": "Jiaogong Road",
-      "body": "West library and museum, gardens, gymnasium, the bridge toward the middle campus, then the east campus. Exploration is open."
+      "university": "Zhejiang Gongshang University",
+      "name": "ZJSU · Jiaogong Rd",
+      "body": "Built-in campus. West library and museum, gardens, gymnasium, the footbridge toward the middle campus, and the east grounds. Open for exploration across six dynamic skies with dinner replies.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and seal collection preview",
+      "imageCaption": "Zhejiang Gongshang University · Jiaogong Road (Built-in)"
     },
     {
       "id": "tonglu",
-      "name": "Tonglu, Hangzhou College of Commerce",
-      "body": "Library, youth square, Keming Lake, teaching clusters, sports halls, and academy housing. Exploration is open."
+      "university": "Zhejiang Gongshang University",
+      "name": "ZJSU · Tonglu",
+      "body": "Built-in campus (Hangzhou College of Commerce). Library, Youth Square, Keming Lake with striding white geese, teaching clusters, sports halls, and academy housing. Open for exploration.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and seal collection preview",
+      "imageCaption": "Zhejiang Gongshang University · Tonglu (Hangzhou College of Commerce)"
+    },
+    {
+      "id": "gdut-dxc",
+      "university": "Guangdong University of Technology",
+      "name": "GDUT · Univ. Town",
+      "body": "Campus pack (60 places / 14 interiors / 20 stamps). Innovation Avenue, Tuanjie Lake, the Cube library, and the cricket oval. Open for solo exploration with walkable interiors.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and stamp album preview",
+      "imageCaption": "GDUT · University Town (60 places · 20 stamps)"
+    },
+    {
+      "id": "gdut-longdong",
+      "university": "Guangdong University of Technology",
+      "name": "GDUT · Longdong",
+      "body": "Campus pack (69 places / 17 interiors / 20 stamps). Mango avenue, round plaza, teaching arch, and Dongping Lake boardwalk with lakeside mallards. Open for solo exploration.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and stamp album preview",
+      "imageCaption": "GDUT · Longdong (69 places · 20 stamps)"
+    },
+    {
+      "id": "gdut-jieyang",
+      "university": "Guangdong University of Technology",
+      "name": "GDUT · Jieyang",
+      "body": "Campus pack (67 places / 19 interiors / 20 stamps). North gate framing, lakeside book steps, circular library, and bright blue running track. Open for solo exploration.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and stamp album preview",
+      "imageCaption": "GDUT · Jieyang (67 places · 20 stamps)"
+    },
+    {
+      "id": "gdut-dongfeng",
+      "university": "Guangdong University of Technology",
+      "name": "GDUT · Dongfeng Rd",
+      "body": "Campus pack (63 places / 18 interiors / 20 stamps). Building No. 7, industrial design galleries with a kinetic paper wheel, and the bougainvillea footbridge. Open for solo exploration.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and stamp album preview",
+      "imageCaption": "GDUT · Dongfeng Road (63 places · 20 stamps)"
+    },
+    {
+      "id": "ynu-chenggong",
+      "university": "Yunnan University",
+      "name": "YNU · Chenggong",
+      "body": "Campus pack (83 places / 22 interiors / 20 stamps). Longmen steps, Zehu Lake black swans, Yunshan flower fields, bell tower, and observatory—destination of the letter from Before the Last Bus.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and stamp album preview",
+      "imageCaption": "Yunnan University · Chenggong (83 places · 20 stamps)"
+    },
+    {
+      "id": "ynu-donglu",
+      "university": "Yunnan University",
+      "name": "YNU · Donglu",
+      "body": "Campus pack (71 places / 23 interiors / 20 stamps). 95 steps, Huize Hall, Zhigong Hall, bell tower, and Ginkgo Avenue paper squirrels. Open for solo exploration.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus journal map and stamp album preview",
+      "imageCaption": "Yunnan University · Donglu (71 places · 20 stamps)"
+    },
+    {
+      "id": "scut-gzic",
+      "university": "South China University of Technology",
+      "name": "SCUT · GZIC",
+      "body": "Multi-floor campus pack (63 places / 20 interiors / 78 floors / 20 stamps). Palm avenue, E3 glass-atrium library, D3 round windows, D1 rooftop garden, Zhihe, and covered lake bridge with stairs and interactive easter eggs.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus multi-floor exploration and journal preview",
+      "imageCaption": "SCUT · Guangzhou International (78 floors · easter eggs)"
+    },
+    {
+      "id": "scut-dxc",
+      "university": "South China University of Technology",
+      "name": "SCUT · Univ. Town",
+      "body": "Multi-floor campus pack (70 places / 23 interiors / 95 floors / 20 stamps). Wenya Square fountain, 8-storey library, concert hall, Renhou Lane, Qin Lake, and residential footbridge with walkable floors and easter eggs.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus multi-floor exploration and journal preview",
+      "imageCaption": "SCUT · University Town (95 floors · easter eggs)"
+    },
+    {
+      "id": "gdufe-gz",
+      "university": "Guangdong University of Finance & Economics",
+      "name": "GDUFE · Guangzhou",
+      "body": "Multi-floor campus pack (50 places / 22 interiors / 96 floors / 20 stamps). South gate red wall, clock tower, Qiaoxin Bridge, tiered library, and Zhengxin Plaza with multi-floor stairs, poster trails, and easter eggs.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus multi-floor exploration and journal preview",
+      "imageCaption": "GDUFE · Guangzhou (96 floors · easter eggs)"
+    },
+    {
+      "id": "gdufe-fs",
+      "university": "Guangdong University of Finance & Economics",
+      "name": "GDUFE · Foshan",
+      "body": "Multi-floor campus pack (50 places / 21 interiors / 71 floors / 20 stamps). East gate white arch, Lian Lake twin bridges, lakeside library, Tongxin Hall, and Youwei Academy with multi-floor exploration and easter eggs.",
+      "image": "./journal.png",
+      "imageAlt": "Origami Campus multi-floor exploration and journal preview",
+      "imageCaption": "GDUFE · Foshan (71 floors · easter eggs)"
+    },
+    {
+      "id": "xisu-changan",
+      "university": "Xi'an International Studies University",
+      "name": "XISU · Chang'an",
+      "body": "New campus pack (62 places / 16 interiors / 20 stamps). Clock tower administration hall, domed multilingual library, teaching skywalks, Window of the World globe, cherry & ginkgo avenues, Mingde Lake, and Qinling mountain folds.",
+      "image": "./xisu-changan.jpg",
+      "imageAlt": "Aerial papercraft view of Xi'an International Studies University Chang'an campus showing the domed multilingual library, clock tower hall, skywalks, world globe plaza, cherry and ginkgo trees, Mingde Lake, and Qinling skyline",
+      "imageCaption": "Xi'an International Studies University · Chang'an (62 places · 16 interiors · 20 stamps)"
+    },
+    {
+      "id": "xisu-yanta",
+      "university": "Xi'an International Studies University",
+      "name": "XISU · Yanta",
+      "body": "New campus pack (48 places / 14 interiors / 20 stamps). 1952 heritage clock hall, French plane-tree walk, Han College, Yanying Lotus Pond, vintage auditorium, and the Giant Wild Goose Pagoda rising on the horizon.",
+      "image": "./xisu-yanta.jpg",
+      "imageAlt": "Aerial papercraft view of Xi'an International Studies University Yanta campus showing the 1952 heritage brick clock hall, French plane-tree walk, Han College, lotus pond, vintage auditorium, and Giant Wild Goose Pagoda skyline",
+      "imageCaption": "Xi'an International Studies University · Yanta (48 places · 14 interiors · 20 stamps)"
     }
   ],
   "shotJournalAlt": "Xiasha journal map marking the paper wing gate and collected seals",
@@ -147,5 +311,368 @@
   "contactAction": "Send email",
   "footerLicense": "PolyForm Noncommercial 1.0.0, plus a Claude Restriction. Commercial use is not allowed.",
   "imageError": "This screenshot did not load. Refresh the page to try again.",
-  "configError": "The site cannot start because the contact email is missing."
+  "configError": "The site cannot start because the contact email is missing.",
+  "studio": {
+    "kicker": "3D Naiwa & DIY Studio",
+    "title": "Spin the 29-model cast, then pack your avatar and club room for campus.",
+    "lead": "Orbit all 29 campus characters, wildlife species, and club furniture pieces in live WebGL; drop any local .glb or .vrm to check OpenCampus triangle budgets and export manifest.json; compose a copyable Naiwa <div> meme card; furnish the <div> and live 3D Club Studio floorplan; or snap a local real-person × 3D Naiwa co-photo keepsake.",
+    "showcaseTitle": "3D Vinyl Showcase Stage (All 29 Models)",
+    "showcaseLead": "Drag to orbit 360 degrees, scroll to zoom, and switch campus lighting moods across characters, wildlife, and 3D club furniture.",
+    "categoryAll": "All (29)",
+    "categoryCharacter": "Characters (12)",
+    "categoryWildlife": "Wildlife (6)",
+    "categoryProp": "3D Props & Furniture (11)",
+    "lightingLabel": "Stage lighting",
+    "lightingDaylight": "Daylight",
+    "lightingSunset": "Sunset",
+    "lightingEvening": "Evening",
+    "autoRotate": "Auto-rotate",
+    "resetView": "Reset view",
+    "stageHint": "Drag to orbit · Scroll to zoom · Right-drag to pan",
+    "loadingModel": "Unfolding 3D model…",
+    "modelLoadError": "This model could not be loaded yet. If it belongs to the incoming asset batch, place the .glb in public/models/ and retry.",
+    "webglError": "WebGL could not be initialized in this browser. You can still use the DIY manifest.json builder, Naiwa meme card studio, and Club Studio floorplan designer below.",
+    "retryLoad": "Retry",
+    "statsTriangles": "Triangles",
+    "statsMeshes": "Meshes",
+    "statsHeight": "Target height",
+    "statsRawSize": "Bounds",
+    "statsSourceBuiltIn": "Built-in",
+    "statsSourceLocal": "Local .glb / .vrm",
+    "locomotionLabel": "Locomotion",
+    "locomotionBipedWaddle": "Biped Waddle",
+    "locomotionHumanoidStylized": "Humanoid Stylized (VRM)",
+    "locomotionQuadrupedCat": "Quadruped Cat",
+    "locomotionFloatingProp": "Floating Prop",
+    "useInDiy": "Load into DIY builder",
+    "models": {
+      "naiwa_classic": {
+        "name": "Classic Naiwa",
+        "body": "Origami Campus canonical golden vinyl mascot with a warm pear-shaped silhouette, cream round belly, sage-green eye rings, and a lively biped waddle rig."
+      },
+      "naiwa_naidan": {
+        "name": "Naidan (Egg Naiwa)",
+        "body": "Round egg-proportioned Naiwa family scholar (dot-naiwa-1165). Standing 0.72 m tall with a golden shell and cream belly, often spotted at the library wearing the Pass-Every-Exam Mortarboard."
+      },
+      "naiwa_youth": {
+        "name": "Youth Naiwa",
+        "body": "Curious young Naiwa family member (dot-naiwa-0135) with bright oversized dark eyes and a signature inquisitive head-tilt beside the campus lake."
+      },
+      "naiwa_dapper": {
+        "name": "Dapper Side-Part Naiwa",
+        "body": "Sharp Naiwa family member sporting seamless 360-degree sculpted 3/7 combed dark-brown hair and a calm two-finger sword seal."
+      },
+      "naiwa_naishu": {
+        "name": "Naishu (Mouse Buddy)",
+        "body": "Cheerful Naiwa companion (dot-naiwa-1376) featuring big rounded mouse ears, a slender curled tail, and a bright courtyard wave."
+      },
+      "naiwa_naidou": {
+        "name": "Naidou (Bean Buddy)",
+        "body": "Compact golden bean-shaped Naiwa family friend (dot-naiwa-1167) with wide green-rimmed eyes and two tiny stubby feet."
+      },
+      "naiwa_naifen": {
+        "name": "Naifen (Pink Naiwa)",
+        "body": "Community-classic pastel pink Naiwa family member carrying the signature calm belly-rest stance and pale oval tummy."
+      },
+      "cat_orange": {
+        "name": "Marmalade Paper Cat",
+        "body": "A familiar guide at the Xiasha paper wing gate, folded in warm tangerine stock that catches lantern light."
+      },
+      "cat_teal": {
+        "name": "Celadon Paper Cat",
+        "body": "Often spotted near Ink Lake and the library walkway, folded in calm celadon tones for slow walks."
+      },
+      "cat_snow": {
+        "name": "Snow Paper Cat",
+        "body": "Winter mail-route companion folded from crisp off-white paper that stands out cleanly in evening scenes."
+      },
+      "cat_inkwell": {
+        "name": "Inkwell Paper Cat",
+        "body": "Deep indigo stock inspired by fountain-pen ink, guiding night walks across folded bridges."
+      },
+      "matcha_cat": {
+        "name": "Matcha Cat",
+        "body": "Twelve-bone rigged matcha-green campus kitten wearing a cream ribbon bow, often curled beside the club teahouse rug."
+      },
+      "wildlife_mallard": {
+        "name": "Ink Lake Mallard",
+        "body": "Campus lakeside resident waddling along the folded promenade and lotus edge."
+      },
+      "wildlife_koi": {
+        "name": "Vermilion Koi",
+        "body": "Origami-creased pond koi gliding beneath the campus stone bridges."
+      },
+      "wildlife_black_swan": {
+        "name": "Mirror Lake Black Swan",
+        "body": "Graceful resident of Mirror Lake and Mingde Lake, gliding past lotus reeds with dark plumage and a crimson bill."
+      },
+      "wildlife_white_goose": {
+        "name": "Tonglu White Goose",
+        "body": "Proud waterside guardian of Keming Lake, striding along the timber boardwalk with unmistakable campus swagger."
+      },
+      "wildlife_squirrel": {
+        "name": "Ginkgo Squirrel",
+        "body": "Bushy-tailed campus forager darting between ginkgo boughs and stone steps with a tucked acorn."
+      },
+      "wildlife_pigeon": {
+        "name": "Plaza White Pigeon",
+        "body": "Clock-tower and courtyard regular that gathers in gentle flocks across sunlit campus plazas."
+      },
+      "prop_mortarboard": {
+        "name": "Pass-Every-Exam Mortarboard",
+        "body": "Canonical academic cap with a golden tassel (dot-naiwa-1545), built both as a lucky finals headwear attachment and a study-desk keepsake."
+      },
+      "prop_check_sign": {
+        "name": "Checkpoint Signpost",
+        "body": "Folded campus wayfinder marking seasonal seal stops and walking routes."
+      },
+      "prop_naiwa_martial": {
+        "name": "Kung Fu Naiwa Statue",
+        "body": "Canonical upper-fist lower-palm martial stance Naiwa sculpture (dot-naiwa-0204) crafted as a bold centerpiece for the club display stage."
+      },
+      "prop_naiwa_panic": {
+        "name": "Head-Clutch Shock Naiwa Statue",
+        "body": "Expressive 3/7 side-parted Naiwa vinyl sculpture clutching both dark-tipped hands to its head in peak finals-week disbelief."
+      },
+      "prop_naiwa_sword_seal": {
+        "name": "Sword-Seal Dapper Naiwa Statue",
+        "body": "Combed side-part Naiwa sculpture forming an upright left-hand and downward right-hand two-finger sword seal to bless every exam and compile."
+      },
+      "prop_campus_bench": {
+        "name": "Courtyard Bench",
+        "body": "Warm timber-and-paper bench built to drop cleanly along any tree-lined quad or sunlit club window."
+      },
+      "prop_club_sofa": {
+        "name": "Two-Seat Club Sofa",
+        "body": "Warm terracotta-and-cream upholstered loveseat tailored for late-afternoon club discussions."
+      },
+      "prop_club_bookshelf": {
+        "name": "Timber Club Bookshelf",
+        "body": "Multi-tier oak shelving stocked with club zines, campus sketchbooks, and small vinyl keepsakes."
+      },
+      "prop_retro_coffee_table": {
+        "name": "Walnut Latte Coffee Table",
+        "body": "Rounded walnut cafe table topped with latte art and an open notebook for cozy club tea breaks."
+      },
+      "prop_sakura_lantern": {
+        "name": "Sakura Iron Lantern",
+        "body": "Vintage wrought-iron floor lantern twined with sakura blossoms, casting a warm amber glow indoors or out."
+      },
+      "prop_potted_plant": {
+        "name": "Terracotta Camellia Plant",
+        "body": "Leafy indoor camellia set in a hand-thrown terracotta pot to brighten window corners and reading nooks."
+      }
+    },
+    "diyTitle": "Local .glb / .vrm Inspector & 1-Click DIY manifest.json",
+    "diyLead": "Drop any local .glb or .vrm to preview it in the 3D stage above, verify OpenCampus triangle budgets (.vrm files automatically select HumanoidStylized locomotion), and download a Unity DiyValidator-compatible manifest.json.",
+    "dropTitle": "Drop a local .glb or .vrm file here, or browse",
+    "dropHint": "Validates the glTF 2.0 / VRM binary magic header (0x46546C67) locally in your browser. Nothing is uploaded.",
+    "dropAction": "Choose local .glb / .vrm",
+    "dropInvalidFile": "Validation failed: this file does not start with the glTF 2.0 / VRM binary magic header (0x46546C67). Export a binary .glb or .vrm and try again.",
+    "dropParseError": "Could not parse this .glb / .vrm file. Check that its meshes and materials are intact and re-export.",
+    "dropLoadedPrefix": "Previewing local file: ",
+    "dropReturnBuiltIn": "Return to built-in catalog",
+    "budgetTitle": "OpenCampus triangle budget",
+    "budgetHint": "Avatar <= 60,000 · Prop <= 30,000 · Accessory <= 20,000",
+    "budgetPass": "Within budget",
+    "budgetOver": "Over budget — decimate mesh before importing",
+    "budgetWaiting": "Load a catalog figure or drop a local .glb / .vrm to measure its triangle budget.",
+    "fieldKind": "Asset kind",
+    "kindAvatar": "Avatar (<= 60,000 tris)",
+    "kindProp": "Prop (<= 30,000 tris)",
+    "kindAccessory": "Accessory (<= 20,000 tris)",
+    "fieldSlug": "Folder slug",
+    "fieldSlugPlaceholder": "e.g. my-naiwa-vinyl",
+    "slugValid": "Valid slug for folder naming and Unity DiyValidator.",
+    "slugErrorEmpty": "Enter a slug identifier.",
+    "slugErrorShort": "Slug must be at least 2 characters long.",
+    "slugErrorLong": "Slug must be 48 characters or fewer.",
+    "slugErrorChars": "Use lowercase letters, digits, hyphens, or underscores, starting with a letter or digit.",
+    "fieldDisplayName": "Display name",
+    "fieldSubtitle": "Subtitle",
+    "fieldHeight": "Target height (meters)",
+    "fieldLocomotion": "Locomotion",
+    "fieldSlot": "Attachment slot",
+    "slotNone": "None",
+    "slotHead": "Head",
+    "slotNeck": "Neck",
+    "slotBack": "Back",
+    "slotHand": "Hand",
+    "manifestPreviewTitle": "Live manifest.json preview",
+    "downloadManifest": "Download manifest.json",
+    "copyManifest": "Copy JSON",
+    "copiedNotice": "Copied to clipboard.",
+    "copyFailedNotice": "Clipboard access was blocked. Select and copy from the code preview below.",
+    "diyFolderNote": "Place the downloaded manifest.json beside model.glb (or model.vrm for VRM avatars) inside a folder named after your slug to drop it into OpenCampus.",
+    "defaultDiyDisplayName": "Custom Paper Figure",
+    "defaultDiySubtitle": "Custom 3D vinyl asset for Origami Campus",
+    "memeTitle": "Interactive <div> Naiwa Meme Card Builder",
+    "memeLead": "Pick one of six iconic Naiwa poses, edit the caption, toggle campus stickers and paper themes, and copy a self-contained HTML <div> snippet.",
+    "presetsLabel": "Six iconic Naiwa presets",
+    "captionLabel": "Caption",
+    "subtitleLabel": "Subtitle",
+    "stickersLabel": "Sticker chips",
+    "themesLabel": "Card theme",
+    "previewLabel": "Live <div> card preview",
+    "copyHtmlAction": "Copy <div> HTML",
+    "toggleCodeShow": "Show HTML snippet",
+    "toggleCodeHide": "Hide HTML snippet",
+    "themeFoldbook": "Foldbook Cream",
+    "themeInk": "Ink Night",
+    "themeCrimson": "Crimson Seal",
+    "themeMatcha": "Matcha Quad",
+    "stickers": {
+      "paper_seal": "Paper Seal",
+      "campus_pass": "Campus Pass",
+      "vinyl_stamp": "Vinyl Edition",
+      "study_star": "Full Attendance"
+    },
+    "presets": {
+      "side_glance": {
+        "name": "Side-Glance Belly Rub",
+        "badge": "SIDE GLANCE",
+        "caption": "Skipping the 8 a.m. lecture again?",
+        "subtitle": "Classic Naiwa pats its round belly while quietly taking notes at the gate."
+      },
+      "belly_laugh": {
+        "name": "Head-Back Belly Laugh",
+        "badge": "PURE JOY",
+        "caption": "Laughing hard enough to crease the sheet!",
+        "subtitle": "Golden Naiwa holds its cream belly as today's highlight gets stamped into the journal."
+      },
+      "martial_stance": {
+        "name": "Upper-Fist Lower-Palm",
+        "badge": "NAIWA KUNG FU",
+        "caption": "Grounded stance. Ready for finals week.",
+        "subtitle": "Upper fist raised, lower palm steady — every deadline handled cleanly."
+      },
+      "head_clutch_shock": {
+        "name": "Head-Clutch Shock",
+        "badge": "TOTAL SHOCK",
+        "caption": "Wait — the full report is due tonight?!",
+        "subtitle": "Even the 3/7 side-part hair cannot survive this syllabus plot twist."
+      },
+      "youth_head_tilt": {
+        "name": "Youth Naiwa Head-Tilt",
+        "badge": "STUDY BUDDY",
+        "caption": "Finished reading today's chapter yet?",
+        "subtitle": "Youth Naiwa tilts its round golden head beside Ink Lake, waiting for your library seal."
+      },
+      "sword_seal": {
+        "name": "Dapper Sword Seal",
+        "badge": "SWORD SEAL",
+        "caption": "Two fingers raised — zero bugs, all exams passed.",
+        "subtitle": "Dapper Naiwa locks in the sky-and-earth sword seal on the central plaza."
+      }
+    },
+    "club": {
+      "title": "Interactive <div> 3D Club Studio Room Planner",
+      "lead": "Furnish the 10.0m × 8.4m oak-floor club room on an interactive <div> architectural floorplan — click palette chips to place items, drag tokens across the room, rotate +45°, scale 0.7x–1.8x, and download studio_layout.json straight for <OrigamiCampus>/Player/ClubStudio/.",
+      "presetsLabel": "Instant room presets",
+      "presetGallery": "Naiwa Vinyl Gallery",
+      "presetTeahouse": "Warm Club Teahouse",
+      "presetCustomBadge": "Custom Layout",
+      "clearRoom": "Clear room",
+      "paletteLabel": "Click a furniture chip to add to room",
+      "roomDimensionsBadge": "10.0m × 8.4m Oak Club Room",
+      "roomBoundsHint": "Bounds X: -4.3..+4.3m · Z: -3.6..+3.6m (drag tokens or nudge with arrow keys)",
+      "zoneNorthStage": "North Display Stage (+Z)",
+      "zoneCenterRug": "Center Woven Rug",
+      "zoneSouthWindow": "Panoramic South Window (-Z)",
+      "zoneWestWindow": "Panoramic West Window (-X)",
+      "zoneEastDoor": "Entry (+X)",
+      "emptyRoomTitle": "Club room is empty",
+      "emptyRoomHint": "Click any furniture chip above to place items onto the floorplan, or load the Naiwa Vinyl Gallery or Warm Club Teahouse preset.",
+      "countLabel": "Placed items",
+      "inspectorTitle": "Selected furniture",
+      "inspectorEmpty": "Click any <div> furniture token on the floorplan — or add one from the palette chips above — to adjust X/Z coordinates, rotation, and scale.",
+      "fieldPosX": "Position X (m)",
+      "fieldPosZ": "Position Z (m)",
+      "fieldRotation": "Rotation (yawDegrees)",
+      "fieldScale": "Scale (0.7x – 1.8x)",
+      "rotatePlus45": "Rotate +45°",
+      "previewIn3d": "Preview in 3D stage",
+      "removeItem": "Remove item",
+      "downloadLayout": "Download studio_layout.json",
+      "copyLayout": "Copy layout JSON",
+      "toggleJsonShow": "Show studio_layout.json",
+      "toggleJsonHide": "Hide studio_layout.json",
+      "installPathNote": "Drop the downloaded studio_layout.json into <OrigamiCampus>/Player/ClubStudio/ and press J in-game to walk straight into your custom 3D club studio.",
+      "limitReachedNotice": "Room limit of 24 placed items reached. Remove an item before adding more.",
+      "dioramaTitle": "Live 3D Club Room Diorama",
+      "dioramaHint": "Drag to orbit · Scroll to zoom · Right-drag to pan · Floorplan edits sync live in 3D",
+      "dioramaResetView": "Reset 3D view",
+      "dioramaLoading": "Loading 3D furniture models...",
+      "dioramaError": "WebGL 3D room preview is unavailable in this browser. The interactive <div> floorplan and JSON import/export remain fully usable.",
+      "importLayout": "Import studio_layout.json",
+      "importSuccess": "Imported {count} club items and synced the 3D room preview.",
+      "importSkippedSuffix": " ({skipped} unsupported or DIY entries skipped)",
+      "importErrorInvalidJson": "Import failed: file is not valid JSON.",
+      "importErrorInvalidSchema": "Import failed: expected studio_layout.json with schemaVersion 1 and an items array.",
+      "importErrorEmpty": "Import failed: no supported club furniture items were found.",
+      "furniture": {
+        "prop.club_sofa": "Two-Seat Sofa",
+        "prop.club_bookshelf": "Timber Bookshelf",
+        "prop.retro_coffee_table": "Latte Coffee Table",
+        "prop.potted_plant": "Camellia Plant",
+        "prop.sakura_lantern": "Sakura Lantern",
+        "prop.naiwa_martial": "Kung Fu Naiwa Statue",
+        "prop.naiwa_sword_seal": "Sword-Seal Naiwa Statue",
+        "prop.naiwa_panic": "Head-Clutch Naiwa Statue",
+        "prop.campus_bench": "Campus Wood Bench",
+        "prop.orange_cat_figure": "Marmalade Cat Figure"
+      }
+    },
+    "cophoto": {
+      "title": "Real-Person × 3D Naiwa Co-Photo Booth",
+      "lead": "Start your local webcam or upload a personal photo to pose alongside any of the 29 live 3D models above—or your custom 3D Club Studio room—composited 100% locally in your browser and exported as a 1600×1020 PNG postcard.",
+      "layoutLabel": "Co-photo layout",
+      "layoutArCutout": "Live AR Cutout",
+      "layoutTwinPolaroid": "Twin Polaroid",
+      "layoutClubPostcard": "Club Postcard",
+      "sourceLabel": "Portrait source & 3D view",
+      "startWebcam": "Start live webcam",
+      "stopWebcam": "Stop webcam",
+      "uploadPhoto": "Upload your photo",
+      "clearPhoto": "Clear photo",
+      "sync3dView": "Sync latest 3D view",
+      "mirrorSelfie": "Mirror selfie",
+      "positionSectionLabel": "3D Naiwa placement (or drag directly on canvas)",
+      "sliderPosX": "Horizontal (X)",
+      "sliderPosY": "Vertical (Y)",
+      "sliderScale": "3D Scale",
+      "captionLabel": "Postcard caption",
+      "captionPlaceholder": "Write a keepsake line for your campus snapshot…",
+      "defaultCaption": "Co-photo keepsake with 3D Naiwa at Origami Campus",
+      "themeLabel": "Foldbook frame theme",
+      "themeFoldbook": "Rice-Paper Cream",
+      "themeInk": "Indigo Night",
+      "themeCrimson": "Vermilion Seal",
+      "themeMatcha": "Matcha Bookmark",
+      "privacyBadge": "100% in-browser local compositing — zero uploads",
+      "downloadPng": "Download Co-Photo PNG (1600×1020)",
+      "exportReadyNotice": "Downloaded 1600×1020 co-photo PNG.",
+      "exportErrorNotice": "Could not export PNG. Please try again.",
+      "synced3dNotice": "Synced latest 3D showcase and club room views.",
+      "sync3dUnavailableNotice": "3D stage is not ready yet. Wait for the model above to finish loading.",
+      "webcamActiveNotice": "Live webcam active (composited locally in your browser).",
+      "webcamStoppedNotice": "Webcam stopped and camera stream released.",
+      "cameraDeniedError": "Camera permission was denied. Allow access in your browser or use Upload your photo.",
+      "cameraUnavailableError": "No camera is available in this browser. Use Upload your photo instead.",
+      "photoLoadedPrefix": "Loaded local photo: ",
+      "photoInvalidError": "Could not read that image. Choose a PNG, JPG, or WebP file under 20 MB.",
+      "photoClearedNotice": "Cleared portrait photo and restored the studio backdrop.",
+      "stageAriaLabel": "Real-person and 3D Naiwa co-photo preview canvas",
+      "dragHintAr": "Tip: drag the 3D Naiwa directly inside the canvas in Live AR Cutout mode, or orbit the 3D showcase above and click Sync latest 3D view.",
+      "frameBadge": "ORIGAMI CAMPUS · CO-PHOTO",
+      "sealStamp": "KEEPSAKE",
+      "placeholderTitle": "Start your webcam or upload a campus photo",
+      "placeholderHint": "100% local in-browser compositing · Works with all 29 3D models & club room",
+      "windowPlayerLabel": "PLAYER",
+      "postcardSelfieTag": "CHECK-IN",
+      "modelWaitingHint": "Syncing 3D showcase model…",
+      "clubWaitingHint": "Syncing 3D club studio room…",
+      "activeModelPrefix": "Featured 3D model: "
+    }
+  }
 }
